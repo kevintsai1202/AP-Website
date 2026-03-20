@@ -1,0 +1,1235 @@
+## Page 1
+
+COMPUTER SCIENCE A
+SECTION I
+
+Time—1 hour and 30 minutes
+40 Questions
+
+DIRECTIONS: Determine the answer to each of the following questions or
+Incomplete statements, using the available space for any necessary
+scratchwork. Then decide which is the best of the choices given and fill in
+the corresponding oval on the answer sheet. Do not spend too much time on
+any one problem. (Note that the actual exam will feature an answer sheet,
+but you can practice on a piece of paper.)
+
+NOTES:
+
+m Assume that the classes in the Quick Reference have been imported
+where needed.
+
+m Assume that variables and methods are declared within the context
+of an enclosing class.
+
+m Assume that method calls that have no object or class name prefixed,
+and that are not shown within a complete class definition, appear
+within the context of an enclosing class.
+
+m Assume that parameters in method calls are not null unless
+otherwise stated.
+
+1. What output is produced by the following line of code?
+
+system. out .printin(("This is\n very strange\") ;
+
+(A) \This is\n very strange\
+
+(B) "This is very strange"
+
+## Page 2
+
+This is
+
+very strange
+(D) \"This is
+
+very strange\"
+(E) "This is
+
+very strange"
+
+2. A certain class, someClass, contains a method with the following
+header.
+
+public int getValue(int n)
+
+Suppose that methods with the following headers are now added to
+SomeClass.
+
+I. public int getValue()
+Il. public double getValue(int n)
+Ill. public int getValue (double n)
+
+Which of the above headers will cause an error?
+(A) Ionly
+
+eatery
+) Ilonly
+(D) I and I only
+(E) Land III only
+
+3. Consider the following statement.
+int num = /* expression */;
+Which of the following replacements for /* expression */ creates in
+num a random integer from 2 to 50, including 2 and 50?
+(A) (int) (Math.random() * 50) - 2
+(B) (int) (Math.random() * 49) - 2
+
+## Page 3
+
+(CY (int) (Math.random() * 49) + 2
+(D) (int) (Math.random() * 50) + 2
+(E) (int) (Math.random() * 48) + 2
+
+4. Consider the following code segment.
+int num = 0, score = 10;
+if (num '= 0 && score / num > SOME_CONSTANT)
+statement;
+
+else
+statement2;
+
+What is the result of executing this statement?
+(A) An arithmeticException will be thrown.
+
+(B) A syntax error will occur.
+(C) statement], but not statement2, will be executed.
+
+( statement2, but not statement], will be executed.
+E) Neither statement] nor statement2 will be executed; control will
+pass to the first statement following the if statement.
+
+[ste following shuffle algorithm is used to shuffle an array of int
+values, nums.
+
+public void shuffle ()
+
+{
+
+for (int k = nums.length - 1; k > 0; k--)
+
+{
+int randPos = (int) (Math.random() * (k + 1));
+int temp = nums[k];
+nums[k] = nums[randPos] ;
+nums[randPos] = temp;
+
+}
+
+## Page 4
+
+P
+
+Suppose the initial state of nums is 8, 7, 6, 5, 4, and when the
+method is executed the values generated for randPos are 3, 2, 0, 0,
+in that order. What element will be contained in nums[2] after
+. ee
+
+execution?
+
+(A) 8
+
+(B) 7
+
+(C) «6
+
+ND
+
+(E) 4
+
+Consider the following instance variables and method assignvalues in
+the same class.
+
+private int numRows;
+private int numCols;
+
+private int[][] mat;
+
+/** arr has numCols elements */
+private void assignValues(int[] arr, int value)
+
+{
+for (int k = 0; k < arr.length; k++)
+
+arr[k] = value;
+
+Which of the following code segments will correctly assign mat to have
+the value 100 in each slot? You may assume that the instance variables
+have all been correctly initialized.
+
+I. for (int row = 0; row < numRows; rowt++)
+assignValues(mat [row], 100);
+
+y. for (int col = 0; col < numCols; col++)
+
+assignValues(mat[col], 100);
+
+## Page 5
+
+mu. for (int{] row: mat)
+
+for (int num: row)
+
+num = 100;
+(A) lonly
+(B) II only
+(C) Il only
+I and II only
+
+(E) [and III only
+
+7. Consider the following inheritance hierarchy.
+
+S/ R
+
+Which of the following declarations wif not cause an error? You may
+assume that each of the classes above has -argument constructor.
+OO
+I. WheatCereal w = new Cereal();
+Il. cereal cl = new Cereal ();
+
+Ill. cereal c2 = new RiceCereal();
+
+(A) Tonly
+(B) II only
+(C) Il only
+
+\O. and III only
+) LIL and Il
+
+Questions 8 and 9 refer to the following class definitions.
+
+## Page 6
+
+public Class1
+
+{
+public void method1()
+{ /* implementation not shown */ }
+
+public class Class2 extends Classi
+
+{ —— ——_.
+public void method2()
+{ /* implementation not shown */ }
+
+//Private instance variables and other methods are not shown.
+
+}
+public class Class3 extends Class2
+a
+
+{
+
+public void method3(Class3 other)
+
+{ /* implementation not shown */ }
+
+//Private instance variables and other methods are not shown.
+}
+
+8. Assuming that classi, Class2, and Class3 have no-argument
+constructors, which ts (are) valid in a client class?
+
+I. Classi cl = new Class2();
+Il. class2 c2 = new Class3();
+
+Ill. classi c3 = new Class3();
+
+(A) Ionly
+
+(B) II only
+
+(C) Ilfonly
+
+(D) I and I only
+
+Or II, and III
+
+9. Consider the following declarations in a client class.
+
+Class3 ob3 = new Class3();
+
+## Page 7
+
+Class2 ob2 = new Class2();
+
+Which method calls would be legal?
+I. ob3.method1 () ;
+
+Il. ob2.method3 (ob3) ;
+
+Ill. ob3.méebhod3 (ob2) ;
+
+(A) lonly
+
+(B) HI only
+oan only
+
+(D) Iand III only
+
+(E) I, UL, and Ill
+
+Refer to the following program segment.
+for (int n = 50; n> 0; n=n/ 2)
+
+System.out.println(n) ;
+
+How many lines of output will this segment produce?
+(A) 3Q
+(B) 49
+(C) 7
+\Dy 6
+(E) X\
+
+Let 1ist be an arrayList<string> containing only these elements.
+"John", "Mary", "Harry", "Luis"
+Which of the following statements will cause an error to occur?
+I list.set(2, "6");
+Il. list.add(4, "Pat");
+
+Ill. string s = list.get(4);
+
+## Page 8
+
+(A) I only
+
+(B) II only
+III only
+(D) ILand III only
+
+(E) I, IL, and Ill
+
+12. Consider the following static method.
+
+public static int compute(int n)
+
+{
+for (int i= 1; i < 4; i++)
+n *= n;
+return n;
+}
+
+Which of the following could replace the body of compute, so that the
+new version returns the identical result as the original for all n?
+
+(A) return 4 * n;
+
+(B) return 8 * n;
+
+(C) return 64 * n;
+
+(D) return (int) Math.pow(n, 4);
+
+Oren (int) Math.pow(n, 8);
+
+[ss Consider the following instance variable and method.
+
+## Page 9
+
+private int[] nums;
+
+/** Precondition: nums contains int values in no particular order.
+
+*/
+public int getValue()
+{
+for (int k = 0; k < nums.length; k++)
+{
+if (nums[k] % 2 != 0)
+return k;
+Mi
+return -1;
+#
+
+Suppose the following statement is executed.
+
+int j = getValue();
+
+If the value returned in 3 1s a positive integer, which of the following
+best describes the contents Ofnums? SS
+
+(A) The only odd int in nums Is at position 5.
+
+(B) All values in positions 0 through j-1 are odd.
+
+(C) All values in positions 0 through j-1 are even.
+
+(D) All values in positions nums.1length-1 down to j+1 are odd.
+
+(E) All values in positions nums .length-1 down to j+1 are even.
+
+[1s Consider the following method.
+
+public int mystery (int n)
+{
+if (n == 0)
+return 0;
+else if (nm % 2 == 1)
+return n; 5
+else
+
+return n + mystery(n - 1);
+
+What will be returned by a call to mystery (6)?
+
+## Page 10
+
+(A) 6
+(B)
+
+12
+(D) 27
+(E) 30
+
+Consider the following code segment.
+
+int numi = valuei, num2 = value2, num3 = value3;
+while (numi > num2/|| |numi > num3)
+
+{
+/* body ofloop */
+}
+
+You may assume that valuel, value2, and value3 are int values.
+Which of the following is sufficient to guarantee that /* body of loop «/
+will never be executed?
+(A) There is no statement in /* body of loop */ that leads to
+termination.
+(B) numl < num2
+(C) numi < num3
+
+(D) numl > num2 ¢& numl > num3
+
+7 ou < num2 && numl < num3
+
+16. Consider the following two classes.
+
+## Page 11
+
+public class Performer
+
+<
+public void act()
+{
+System.out.print(" bow") ;
+perform(); ot
+}
+public void perform()
+{
+System.out.print(" act");
+} ——
+}
+public class Singer extends Performer
+{
+public void act()
+{
+System.out.print(" rise");
+super.act();
+System.out.print(" encore");
+}
+public void perform()
+{
+System.out.print(" aria");
+}
+}
+
+Suppose the following declaration appears in a class other than
+
+Performer OF Singer.
+Performer p = new Singer();
+
+What is printed as a result of the call p.act () ;?
+(A) xise bow aria encore
+(B) rise bow act encore
+(C) rise bow act
+
+(D) bow act aria
+
+## Page 12
+
+(E) b aria encore
+Use the program description below for Questions 17-19.
+
+Acar dealer needs a program that will maintain an inventory of cars on his
+lot. There are four types of cars: ¢edans, station wagons, electric cars, and
+
+v3 The model, year, color, and price need to be recorded for each car,
+plus any additional features for the different types of cars. The program
+must allow the dealer to
+
+m Add anew car to the lot.
+
+m Remove a car from the lot.
+
+Correct any data that have been entered.
+
+Display information for any car.
+
+17. The programmer decides to have these classes: car, Inventory,
+Sedan, SUV, ElectricCar, and StationWagon. Which statement is
+true about the relationships between these classes and their attributes?
+
+I. There are no inhetitance relationships between these classes.
+Il. The tnventory class has-a list of car objects.
+Ill. The sedan, suv, ElectricCar, and StationWagon classes are
+independent of each other.
+
+(A) Tonly
+
+(B) II only
+
+(C) IJonly
+
+(D) I and I only
+
+\Et and III only
+
+(8) Suppose that the programmer decides to have a car class and an
+Inventory Class. The Inventory class will maintain a list of all the cars
+on the lot. Here are some of the methods in the program.
+
+## Page 13
+
+19.
+
+addCar //adds a car to the lot
+
+removeCar //removes a car from the lot
+displayCar //displays all the features of a given car
+setColor //sets the color of a car to a given color
+
+// (may be used to correct data)
+getPrice //returns the price of a car
+displayAllCars //displays features for every car on the lot
+
+In each of the following, a class and a method are given. Which is the
+least suitable choice of class to be responsible for the given method?
+
+(A) Car, setColor
+(B) car, removeCar
+(C) Car, getPrice
+(D) car, displayCar
+
+EY inventory, displayAllCars
+
+Suppose car is a superclass and sedan, StationWagon, ElectricCar,
+and suv are subclasses of car. Which of the following is the most likely
+method of the car class to be overridden by at least one of the
+
+subclasses (Sedan, StationWagon, ElectricCar, Or suv)?
+
+(A) setColor(newColor) //sets color of Car to newColor
+(B) AetModel 0) //returns model of Car
+) displaycar() //displays all features of Car
+
+(D) setPrice(newPrice) //sets price of Car to newPrice
+
+(E) getYear() //returns year of Car
+
+Consider the following segment of code.
+
+String word = "conflagration";
+int x = word.indexOf ("flag");
+
+String s = word.substring(0, x);
+
+What will be the result of executing the above segment?
+(A) Asyntax error will occur.
+(B) String s will be the empty string.
+
+## Page 14
+
+(C) String s will contain "flag".
+(D) String s will contain "cont".
+
+(E) String s will contain "con".
+
+a two-dimensional matrix mat with at least one row is initialized and
+will be traversed using a row-major (row-by-row, left-to-right)
+traversal. Which represents the last element accessed?
+
+(A) mat [mat. length{mat [0] .length]
+
+(B) mat[mat[0]. tength] [mat .length]
+
+(C) mat[mat.length - 1] [mat[0].length - 1]
+
+(D) mat [mat [0] length - 1] [mat.length - 1]
+
+(E) at[mat.length - 1] [mat.length - 1]
+
+22. Aclass of 30 students rated their computer science teacher on a scale of
+1 to 10 (1 means awful and 10 means outstanding). The responses
+array is a 30-element integer array of the student responses. An 11-
+
+—— .
+element array freq will count the number of occurrences of each
+response. For example, freq[6] will count the number of students who
+responded 6. The quantity freq[0] will not be used.
+Here is a program that counts the students’ responses and outputs the
+results.
+
+## Page 15
+
+public class StudentEvaluations
+{
+public static void main(String args[])
+{
+int[] responses = {6,6,7,8,10,1,5,4,6,7,
+5,4,3,4,4,9,8,6,7,10,
+6,7,8,8,9,6,7,8,9,2};
+new int[11];
+
+for (int i = 0; i < responses.length; i++)
+
+int[] freq
+
+freq[responses[i]]++;
+//output results
+System.out.print("rating" + "  " + "frequency\n") ;
+for (int rating = 1; rating < freq.length; ratingt++)
+System.out.print(rating + " "+
+
+freq[rating] + "\n");
+
+Suppose the last entry in the initializer list for the responses array was
+incorrectly typed as 12 instead of 2. What would be the result of
+running the program?
+(A) A rating of 12 would be listed with a frequency of 1 in the output
+table.
+
+(B) A rating of 1 would be listed with a frequency of 12 in the output
+table.
+
+(C) ArrayIndexOutOfBoundsException would be thrown.
+A StringIndexOutOfBoundsException would be thrown.
+(E) ANullPointerException would be thrown.
+
+Questions 23-25 are based on the three classes below.
+
+## Page 16
+
+public class Employee
+{
+private String name;
+private int employeeNum;
+private double salary, taxWithheld;
+
+Cpwiic Employee(String aName, int empNum, double aSalary,
+double ae
+{ /* implementatfon not shown */ }
+
+/** Qreturn pre-tax salary */
+public double getSalary()
+{ return salary; }
+
+public String getName()
+{ return name; }
+
+public int getEmployeeNum()
+{ return employeeNum; }
+
+public double getTax()
+{ return taxWithheld; }
+
+public double computePay()
+{ return salary - taxWithheld; }
+
+public class PartTimeEmployee extends Employee
+{ _—_—_—
+
+private double payFraction;
+
+public PartTimeEmployee(String aName, int empNum, double aSalary,
+double aTax, double aPayFraction)
+{ /* implementation not shown */ }
+
+public double getPayFraction()
+{ return payFraction;-}————Y
+
+public double computePay()
+{ return getSalary() * payFraction - getTax();}
+
+public class Consultant extends Employee
+
+{
+
+private static final double BONUS = 5000;
+
+public Consultant (String aName, int empNum, double aSalary,
+double aTax)
+{ /* implementation not shown */ }
+
+public double computePay()
+{ /* imnlementatian cade */ +
+
+## Page 17
+
+23. +The computePay method in the consultant class redefines the
+
+computePay method of the Employee class to add a_bonus to the salary.
+after subtracting the tax withheld. Which represents correct /*
+
+implementation code */ of computePay for Consultant?
+
+I return super.computePay() + BONUS;
+
+I]. super.computePay() ;
+return getSalary() + BONUS;
+
+Ill. return getSalary() - getTax() + BONUS;
+
+(A) Tgnly
+
+(B) II oyly
+
+(C) Ilo
+
+( I and III only
+(E) land II only
+
+[24 sonsider these valid declarations in a client program.
+
+Employee e = new Employee("Noreen Rizvi", 304, 65000, 10000);
+
+Employee p = new PartTimeEmployee("Rafael Frongillo", 287, 40000,
+7000, 0.8);
+
+Employee c = new Consultant("Dan Lepage", 694, 55000, 8500);
+
+Which of the following method calls will cause an error?
+(AX, double x = e.computePay();
+BY double y = p.computePay();
+(C) String n= c.getName () ;
+
+(D) int num = p.getEmployeeNum () ;
+
+(E) double g = p.getPayFraction();
+
+25. Consider the writePayInfo method.
+
+## Page 18
+
+/** Writes Employee name and pay on one line. */
+public static void writePayInfo(Employee e)
+{ System.out.println(e.getName() + " " + e.computePay()); }
+
+The following piece of code invokes this method.
+
+Employee[] empList = new Employee[3];
+
+empList [0] = new Employee("Lila Fontes", 1, 10000, 850);
+empList[1] = new Consultant("Momo Liu", 2, 50000, 8000);
+empList [2] = new PartTimeEmployee("Moses Wilks", 3, 25000, 3750,
+0.6);
+for (Employee e : empList)
+writePayInfo(e) ;
+
+What will happen when this code is executed?
+(A) ANullPointerException will be thrown.
+(B) An ArrayIndexOutOfBoundsException will be thrown.
+
+(C) A compile-time error will occur, with the message that the
+getName method is not in the consultant class.
+
+(D) A compile-time error will occur, with the message that an
+Instance of an Employee object cannot be created.
+
+(E)_A list of employees’ names and corresponding pay will be written
+to the screen.
+
+Consider an array arr that is initialized with int values. The following
+code segment stores in count the number of positive values in arr.
+
+int count = 0, index = 0;
+while (index < arr.length)
+{
+if (arr[index] > 0)
+count++ ;
+
+index++;
+
+## Page 19
+
+Which of the following is equivalent to the above segment?
+L int count = 0;
+
+for (int num : arr)
+
+{
+if (arr[mum] > 0)
+countt+;
+}
+II int\count = 0;
+cor Cn tm : arr)
+{
+if (num > 0)
+EQunt t+ }
+}
+
+ll. int count = 0;
+for (int i = 0; i < arr.length; i++)
+
+{
+if (arr[i] > 0)
+count++;
+}
+(A) Ionly
+(B) II only
+
+(C) Ilfonly
+(D) ILand III only
+(EY [and III only
+
+27. A square matrix is declared as
+
+int[][] mat = new int[SIZE] [SIZE];
+
+where s1zE is an appropriate integer constant. Consider the following
+method.
+
+## Page 20
+
+public static void mystery(int[][] mat, int value, int top, int left,
+int bottom, int right)
+{
+for (int i = left; i <= right; i++)
+{
+mat [top] [i] = value;
+mat [bottom] [i] = value;
+}
+for (int i = top + 1; i <= bottom - 1; i++)
+{
+mat [i] [left] = value;
+mat [i] [right] = value;
+
+Assuming that there are no out-of-range errors, which best describes
+what method mystery does?
+
+(A) Places value in corners of the rectangle with corners (top,
+eft) and (bottom, right)
+
+(B) Places value in the diagonals of the square with corners (top,
+left) and (bottom, right)
+
+(C) Places value in each element of the rectangle with corners (top,
+left) and (bottom, right)
+
+(D) Places value in each element of the border of the rectangle with
+corners (top, left) and (bottom, right)
+
+(E) Places value in the topmost and bottommost rows of the
+rectangle with corners (top, left) and (bottom, right)
+
+28. Consider the following declaration.
+ArrayList<Integer> list = new ArrayList<Integer>();
+Which of the following code segments will place the integers | to 10, in
+any order, in the empty list?
+J for (int i = 0; i < 10; i++)
+list.add(i + 1);
+[ for (int i = 0; i < 10; i++)
+list.add(i, i+ 1);
+
+## Page 21
+
+Ui. for (int i = 9; i >= 0; i--)
+list.add(i, i+ 1);
+
+(A) Tonly
+
+(B) Il only
+
+(C) IJonly
+
+(D) land I only
+
+(EVAL, and II
+
+Assume that a Book class has a compareTo method in which, if b1 and
+b2 are Book objects, b1.compareTo (b2) Is a negative integer if b1 Is less
+than b2, a positive integer if b1 is greater than b2, and 0 if b1 equals b2.
+The following method is intended to return the index of the “smallest”
+book—namely, the book that would appear first in a sorted list of Book
+objects.
+
+/** Precondition:
+
+* - books is initialized with Book objects.
+* - books.length > 0.
+*/
+public static int findMin(Book[] books)
+{
+int minPos = 0;
+for (int index = 1; index < books.length; index++)
+{
+if ( /* condition */ )
+{
+minPos = index;
+}
+}
+return minPos;
+}
+
+Which of the following should be used to replace /* condition */ so
+that findMin works as intended?
+
+(A) books [index] < books[minPos]
+
+## Page 22
+
+(B) books[index] > books [minPos]
+(C) books [index] .compareTo (books[minPos]) > 0
+(D) bogks [index] .compareTo (books [minPos]) >= 0
+
+(E) Acoks [index] .compareTo (books [minPos]) < 0
+
+bo> Refer to the static method removenegs shown below.
+
+/** Precondition: list is an ArrayList<Integer>.
+* Postcondition: All negative values have been removed from list.
+
+*/
+public static void removeNegs(ArrayList<Integer> list)
+{
+int index = 0;
+while (index < list.size())
+{
+if (list.get(index).intValue() < 0)
+a
+list . remove (index) ;
+a
+index++;
+}
+}
+
+For which of the following lists will the method not work as intended?
+(A) 6 -1 -2 5
+
+(B) -1 2 -3 4
+
+(C) 2468
+
+(D) -3
+
+(E) 1 2 3 -8
+
+[> A sorted list of 120 integers is to be searched to determine whether the
+value 100 is in the list. Assuming that the most efficient searching
+algorithm is used, what is the maximum number of elements that must
+be examined?
+
+(A) 7
+(B) 8
+
+## Page 23
+
+32. Consider a sorted array arr of n elements, where n is large and n is
+even. Under which conditions will a sequential search of arr be faster
+than a binary search?
+
+I. The target is not in the list.
+Il. The target is in the first position of the list.
+Ill. The target is in arr [1 + n/2].
+(A) Tonly
+only
+(C) Ionly
+(D) Iand III only
+(E) I and III only
+
+[33Pete to the following data field and method.
+
+## Page 24
+
+private int[] arr;
+
+/** Precondition: arr.length > O and index < arr.length. */
+public void remove(int index)
+{
+int[] b = new int[arr.length - 1];
+int count = 0;
+for (int i = 0; i < arr.length; i++)
+4
+if (i != index)
+{
+b{count] = arr[il];
+
+count++;
+
+}
+/* assertion */
+arr = b;
+
+Which of the following assertions is true when the /* assertion */ line
+is reached during execution of remove?
+
+(A) bik] == arr[k] foro <= k < arr.length.
+
+(B) b{k] == arr[k + 1] foro <= k < arr.length.
+
+(C) bk] == arr[k] forO <= k <= index, and
+
+b[k] == arr[k + 1] for index < k < arr.length - 1.
+(D) b[k] == arr[k] forO <= k < index, and
+
+b[k] == arr[{k + 1] forindex <= k < arr.length - 1.
+(E) b[k] == arr[k] forO <= k < index, and
+
+b[k] == arr[k + 1] for index <= k < arr.length.
+
+34. Consider the following code segment.
+for (int n = 25; n >= 0; n /= 2)
+System.out.println(n) ;
+
+## Page 25
+
+When the segment is executed, how many passes through the for loop
+will there be?
+
+(A) Fewer than 5
+
+\(B)-Between 5 and 12, inclusive
+(C) Between 13 and 25, inclusive
+(D) Between 26 and 100, inclusive
+(E) More than 100
+
+Questions 35—37 refer to the TennisPlayer, GoodPlayer, and WeakPlayer
+classes below. These classes are to be used in a program to simulate a game
+of tennis.
+
+## Page 26
+
+public class TennisPlayer
+
+{
+private String name;
+public TennisPlayer (String aName)
+{ name = aName; }
+public boolean serve()
+{ /* implementation not shown */ }
+}
+public class GoodPlayer extends TennisPlayer ,
+{
+public GoodPlayer (String aName)
+{ /* implementation not shown */ }
+public boolean serve()
+{ /* implementation not shown */ }
+}
+public class WeakPlayer extends TennisPlayer
+_—_—_————_————
+{
+public WeakPlayer (String aName)
+{ /* implementation not shown */ }
+/** Returns true if serve is in (45% probability),
+* false if serve is out (55% probability).
+*/
+public boolean serve()
+{ /* implementation not shown */ }
+}
+
+35. Which of the following declarations will cause an error? You may
+OO we the constructors are correctly implemented.
+
+WeakPlayer t = new TennisPlayer ("Smith") ;
+
+(B) TennisPlayer g new GoodPlayer ("Jones") ;
+
+(C) TennisPlayer w = new WeakPlayer ("Henry") ;
+
+(D) TennisPlayer p = null;
+
+## Page 27
+
+(E) WeakPlayer q = new WeakPlayer ("Grady") ;
+
+36. Refer to the serve method in the weakPlayer class.
+
+/** Returns true if serve is in (45% probability),
+* false if serve is out (55% probability).
+
+*/
+public boolean serve()
+
+{ /* implementation */ }
+
+Which of the following replacements for /* implementation */ satisfy
+the postcondition of the serve method?
+
+1 double value = Math.random() ;
+return value >= 0 || value < 0.45;
+
+Il double value = Math.random() ;
+return value < 0.45;
+
+I. int val = (int) (Math.random() * 100);
+return val < 45;
+
+(A) Tonly
+
+(B) Il only
+
+(C) IJonly
+
+(DVI and III only
+(E) 1,1, and Ill
+
+37. Consider the following class definition.
+
+## Page 28
+
+public class Beginner extends WeakPlayer
+
+OO
+{
+private double costO0fLessons;
+//methods of Beginner class
+}
+
+Refer to the following declarations and method in a client program.
+
+TennisPlayer w = new WeakPlayer ("Harry") ;
+TennisPlayer b = new Beginner("Dick") ;
+
+Beginner bp = new Beginner("Ted") ;
+
+public void giveEncouragement (WeakPlayer t)
+
+{ /* implementation not shown */ }
+
+Which of the following method calls will cause an error?
+_—_——
+IL giveEncouragement (w) ;
+Il. giveEncouragement (b) ;
+Ill. giveEncouragement (bp) ;
+(A) I only
+(B) II only
+(C) I only
+
+(D) I II only
+(EI, I, and Il
+
+A matrix class that manipulates matrices contains the following
+declaration.
+
+## Page 29
+
+private int[][] mat = new int[numRows] [numCols];
+Consider the following method that alters matrix mat.
+
+public void doSomething()
+
+{
+int width = mat[0].length;
+int numRows = mat.length;
+for (int row = 0; row < numRows; rowt+)
+for (int col = 0; col < width/2; col++)
+mat [row] [col] = mat[row] [width - 1 - col];
+}
+
+If mat has current value
+
+123456
+1357911
+
+what will the value of mat be after a call to doSomething?
+
+A)123321
+135531
+
+(Bs) 654456
+119779 11
+
+(C) 54321
+1197531
+(i) 123456
+1234656
+(FE) 13579 11
+13579 11
+
+Questions 39 and 40 refer to the following information.
+
+## Page 30
+
+Consider an array arr that is sorted in increasing order, and method
+findMost given below. Method finamost is intended to find the value in the
+array that occurs most often. If every value occurs exactly once, findMost
+should return -1. If there is more than one value that occurs the most,
+findMost should return any one of those. For example, if arr contains the
+values [1,5,7,7,10], findMost should return 7. If arr contains
+(2,2,2,7,8,8,9,9,9], findMost should return 2 or 9. If arr contains
+[1,2,7,8], findMost should return -1.
+
+Line1: /** Precondition: arr sorted in increasing order.
+Line2:  */
+Line3: public static int findMost(int[] arr)
+
+Line 4: {
+
+Line 5: int index = 0;
+
+Line 6: int count = 1;
+
+Line 7: int maxCountSoFar = 1;
+
+Line 8: int mostSoFar = arr[0];
+
+Line 9: while (index < arr.length - 1)
+Line 10: {
+
+Line 11: while (index < arr.length - 1 &&
+Line 12: arr[index] == arr[index + 1])
+Line 13: {
+
+Line 14: count++;
+
+Line 15: index++;
+
+Line 16: }
+
+Line 17: if (count > maxCountSoFar)
+Line 18: {
+
+Line 19: maxCountSoFar = count;
+Line 20: mostSoFar = arr[index];
+Line 21: }
+
+Line 22: index++;
+
+Line 23: }
+
+Line 24: if (maxCountSoFar == 1)
+
+Line 25: return -1;
+
+Line 26: else
+
+Line 27: return mostSoFar;
+
+Line 28: }
+
+## Page 31
+
+39.
+
+40.
+
+The method finamost does not always work as intended. An incorrect
+result will be returned if arr contains the values
+
+(A) [42,3,4,5]
+( [6,6,6,6]
+(C) [1,2,2,3,4,5]
+
+(D) [1,1,3,4,5,5,5,7]
+(E) [2,2,2,4,5,5]
+
+Which of the following changes should be made so that method
+findMost will work as intended?
+
+(A) Insert the statement count = 1; between Lines 20 and 21.
+(B) Insert the statement count = 1; between Lines 21 and 22.
+(C) Insert the statement count = 1; between Lines 16 and 17.
+(D) Insert the statement count = 0; between Lines 23 and 24.
+(E) Insert the statement count = 1; between Lines 23 and 24.
+
+END OF SECTION I

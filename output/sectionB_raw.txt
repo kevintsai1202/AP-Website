@@ -1,0 +1,503 @@
+## Page 1
+
+COMPUTER SCIENCE A
+SECTION II
+
+Time—1 hour and 30 minutes
+4 Questions
+
+DIRECTIONS: SHOW ALL YOUR WORK. REMEMBER THAT
+PROGRAM SEGMENTS ARE TO BE WRITTEN IN JAVA.
+
+Write your answers in the separate Free-Response booklet
+provided. (Note that the actual exam will feature an answer
+booklet, but you can practice on a piece of paper.)
+
+NOTES:
+
+m= Assume that the classes in the Quick Reference have been imported
+where appropriate.
+
+m= Unless otherwise noted in the question, assume that parameters in
+method calls are not nu11 and that methods are called only when
+their preconditions are satisfied.
+
+m= In writing solutions for each question, you may use any of the
+accessible methods that are listed in classes defined in that question.
+Writing significant amounts of code that can be replaced by a call to
+one of these methods will not receive full credit.
+
+1. A wordset, whose partial implementation is shown in the class
+declaration below, stores a set of string objects in no particular order
+and contains no duplicates. Each word is a sequence of capital letters
+only.
+
+## Page 2
+
+public class WordSet
+{
+
+/** Constructor initializes set to empty. */
+public WordSet()
+{ /* implementation not shown */ }
+
+/** Returns the number of words in set. */
+public int size()
+{ /* implementation not shown */ }
+
+/** Adds word to set.
+
+*/
+
+public void insert(String word)
+
+{ /* implementation not shown */ }
+
+/** Removes word from set if present, else does nothing.
+x/
+
+public void remove(String word)
+
+{ /* implementation not shown */ }
+
+/** Returns kth word in alphabetical order, where 1 <= k <= size().
+*/
+
+public String findkth(int k)
+
+{ /* implementation not shown */ }
+
+/** Returns true if set contains word, false otherwise. */
+public boolean contains(String word)
+
+{ /* implementation not shown */ }
+
+//Other instance variables, constructors, and methods are not shown.
+
+The findkth method returns the Ath word in alphabetical order in the
+set, even though the implementation of wordset may not be sorted. The
+number k ranges from 1 (corresponding to first in alphabetical order) to
+N, where N is the number of words in the set. For example, if wordset
+s Stores the words {"GRAPE", "PEAR", "FIG", "APPLE"}, here are the
+values when s.findkth(k) 1s called.
+
+k values of s. findkth (k)
+1 APPLE
+2 FIG
+
+3 GRAPE
+
+## Page 3
+
+PEAR
+
+Class information for this question
+
+public
+
+public
+public
+public
+public
+public
+public
+
+class WordSet
+
+WordSet ()
+int size()
+
+void insert (String word)
+
+void remove(String word)
+String findkth(int k)
+
+boolean contains(String word)
+
+(a) Write a client method counta that returns the number of words in
+
+WordSet
+
+s that begin with the letter “A.” In writing counta, you
+
+may call any of the methods of the wordset class. Assume that the
+methods work as specified.
+
+Complete method counta.
+
+/** Returns the number of words in s that begin with "A".
+
+*/
+
+public static int countA(WordSet s)
+
+(b) Write a client method removea that removes all words that begin
+with “A” from a non-null wordset. If there are no such words in s,
+then removea does nothing. In writing removea, you may call
+method counta specified in part (a). Assume that counta works as
+specified, regardless of what you wrote in part (a).
+
+Complete method removea.
+
+## Page 4
+
+/** Removes from WordSet s all words that begin with the letter "A".
+* Precondition: WordSet is not null.
+
+* Postcondition: WordSet s contains no words that begin with
+*
+
+*/
+
+public static void removeA(WordSet s)
+
+"A", but is otherwise unchanged.
+
+2. A clothing store sells shoes, pants, and tops. The store also allows a
+customer to buy an “outfit,” which consists of three items: one pair of
+shoes, one pair of pants, and one top.
+
+Each clothing item has a description and a price. The four types of
+clothing items are represented by the four classes shoes, Pants, Top,
+
+and outfit. All four classes are subclasses of a clothingItem class,
+shown below.
+
+## Page 5
+
+public class ClothingItem
+38
+
+private String description;
+
+private double price;
+
+public ClothingItem()
+{
+description = "";
+
+price = 0;
+
+public ClothingItem(String descr, double aPrice)
+{
+description = descr;
+
+price = aPrice;
+public String getDescription()
+{ return description; }
+public double getPrice()
+
+{ return price; }
+
+The following diagram shows the relationship between the
+ClothingItem Class and the shoes, Pants, Top, and out £it classes.
+
+ClothingItem
+
+The store allows customers to create outfit clothing items, each of
+which includes a pair of shoes, pants, and a top. The description of the
+outfit consists of the description of the shoes, pants, and top, in that
+
+## Page 6
+
+order, separated by "/" and followed by a space and "outfit". The
+price of an outfit is calculated as follows. If the sum of the prices of any
+two items equals or exceeds $100, there is a 25% discount on the sum
+of the prices of all three items. Otherwise there is a 10% discount.
+
+For example, an outfit consisting of sneakers ($40), blue jeans ($50),
+and a T-shirt ($10) would have the name "sneakers/blue jeans/T-
+shirt outfit" and a price of 0.90(40 + 50 + 10) = $90.00. An outfit
+consisting of loafers ($50), cutoffs ($20), and dress-shirt ($60) would
+have the description "loafers/cutoffs/dress-shirt outfit" and
+price 0.75(50 + 20 + 60) = $97.50.
+
+Write the outfit subclass of clothingItem. Your implementation must
+have just one constructor that takes three parameters representing a pair
+of shoes, pants, and a top, in that order.
+
+A client class that uses the outfit class should be able to create an
+outfit, get its description, and get its price. Your implementation should
+be such that the client code has the following behavior:
+
+Shoes shoes;
+Pants pants;
+Top top;
+
+/* Code to initialize shoes, pants, and top */
+
+ClothingItem outfit =
+
+new Outfit (shoes, pants, top); //Compiles without error
+ClothingItem outfit =
+
+new Outfit (pants, shoes, top); //Compile-time error
+ClothingItem outfit =
+
+new Outfit (shoes, top, pants); //Compile-time error
+
+3. Consider a note keeper object that is designed to store and manipulate a
+list of short notes. Here are some typical notes:
+
+## Page 7
+
+pick up drycleaning
+special dog chow
+car registration
+dentist Monday
+
+dog license
+
+A note is represented by the following class.
+
+public class Note
+
+{
+/** Returns a one-line note. */
+public String getNote()
+{ /* implementation not shown */ }
+//There may be instance variables, constructors, and methods
+//that are not shown.
+}
+
+A note keeper is represented by the Notekeeper class shown below.
+
+public class NoteKeeper
+{
+/** The list of notes */
+private ArrayList<Note> noteList;
+
+/** Prints all notes in noteList, as described in part(a).
+*/
+
+public void printNotes()
+
+{ /* to be implemented in part (a) */}
+
+/** Removes all notes with specified string from noteList,
+
+* as described in part (b).
+
+* If none of the notes in noteList contains the given string,
+* the list remains unchanged.
+
+*/
+
+public void removeNotes(String str)
+
+{ /* to be implemented in part (b) */ }
+
+//There may be instance variables, constructors, and methods
+//that are not shown.
+
+## Page 8
+
+(a) Write the Notekeeper method printNotes. This method prints all of
+the notes in noteList, one per line, and numbers the notes, starting
+at 1. The output should look like this.
+
+pick up drycleaning
+special dog chow
+car registration
+
+dentist Monday
+
+ao fF WN eB
+
+dog license
+
+Complete method printNotes.
+
+/** Prints all notes in noteList, as described in part(a).
+*/
+public void printNotes()
+
+(b) Write the notekeeper method removeNotes. Method removeNotes
+removes all notes from noteList that contain the string specified by
+the parameter. The ordering of the remaining notes should be left
+unchanged. For example, suppose that a NoteKeeper variable,
+notes, has a noteList containing the following.
+
+[pick up drycleaning, special dog chow, car registration,
+
+dentist Monday, dog license]
+
+The method call notes. removeNotes ("dog") should modify the
+noteList Of notes to be
+
+[pick up drycleaning, car registration, dentist Monday]
+
+The method call notes.removeNotes ("cow") should leave the list
+shown above unchanged.
+
+Here’s another example. If noteList contains
+
+[pick up car, buy carrots, dog license, carpet cleaning]
+
+## Page 9
+
+the method call notes.removeNotes("car") should modify the
+noteList of notes to be
+
+[dog license]
+
+Complete method removeNotes.
+
+/** Removes all notes with specified string from noteList,
+
+* as described in part (b).
+
+* If none of the notes in noteList contains the given string,
+* the list remains unchanged.
+
+*/
+
+public void removeNotes(String str)
+
+4. Consider the problem of keeping track of the available seats in a theater.
+Theater seats can be represented with a two-dimensional array of
+integers, where a value of 0 shows a seat is available, while a value of 1
+indicates that the seat is occupied. For example, the array below shows
+the current seat availability for a show in a small theater.
+
+fo] [1] [2] [3] [4] 65)
+[0] ie) 0 1. di 0 1
+[1] 0 1 ie) 1 fe) 1
+[2] 1 0 (0) 0 0 (e)
+
+The seat at slot [1] [3] is taken, but seat [0] [4] is still available.
+
+A show can be represented by the show class shown below.
+
+## Page 10
+
+public class Show
+
+{
+/** The seats for this show */
+private int[][] seats;
+
+private final int SEATS_PER_ROW = <some integer value>;
+private final int NUM_ROWS = <some integervalue>;
+
+/** Reserve two adjacent seats and return true if this was
+
+* successfully done, false otherwise, as described in part (a).
+*/
+
+public boolean twoTogether()
+
+{ /* to be implemented in part (a) */ }
+
+/** Return the lowest seat number in the specified row for a
+
+* block of seatsNeeded empty adjacent seats, as described in part (b).
+*/
+
+public int findAdjacent(int row, int seatsNeeded)
+
+{ /* to be implemented in part (b) */ }
+
+//There may be instance variables, constructors, and methods
+//that are not shown.
+
+(a) Write the show method twoTogether, which reserves two adjacent
+seats and returns true if this was successfully done. If it is not
+possible to find two adjacent seats that are unoccupied, the method
+should leave the show unchanged and return false. For example,
+suppose this is the state of a show.
+
+[0] [i] [2] [3] [4] [5]
+[0] 0 0 1 1 0) 1
+[1] 0 “| 0 i, 0) 1
+[2] 1 0 0 0) 1 1
+
+A call to twoTogether should return true, and the final state of the
+show could be any one of the following three configurations.
+
+## Page 11
+
+fo] [1] [2] [3] [4] [5]
+[0] 1 1 1 1 0) 1
+[1] 0) 1 0) 1 0)
+[2] 1 ) ) ) 1 1
+
+OR
+[0] [1] [2] [3] [4] [5]
+[0] (e) ) 1 1 (e) 1
+[1] ) 1 @) 1 (e) 1
+[2] 1 il 1 (e) 1 1
+OR
+
+fo] [1] [2] [3] [4] [5]
+[0] Oo ) 1 1 ) 1
+[1] 0) 1 0) 1 0)
+[2] 1 ) 1 1 1 1
+
+For the following state of a show, a call to twoTogether should
+return false and leave the two-dimensional array as shown.
+
+fo] [1] [2] [3] [4] [5]
+[0] 0) 1 0 1 1 0)
+[1] 1 1 0) 1 0) 1
+[2] 0) 1 1 1 1 1
+
+| Class information for this question |
+
+## Page 12
+
+public class Show
+
+private int[][] seats
+
+private final int SEATS_PER_ROW
+private final int NUM_ROWS
+public boolean twoTogether ()
+
+public int findAdjacent(int row, int seatsNeeded)
+
+Complete method twoTogether.
+
+/** Reserve two adjacent seats and return true if this was
+
+* successfully done, false otherwise, as described in part (a).
+*/
+
+public boolean twoTogether()
+
+(b) Write the show method findadjacent, which finds the lowest seat
+number in the specified row for a specified number of empty
+adjacent seats. If no such block of empty seats exists, the
+findAdjacent method should return -1. No changes should be made
+to the state of the show, irrespective of the value returned.
+
+For example, suppose the diagram of seats is as shown.
+Co] [1] (2) [3] [4] [5]
+[0] ) 1 1 0) ) 0)
+
+[1] 0) (0) ) 0)
+[2] 1 e) 0 1 ) 0)
+
+The following table shows some examples of calling findadjacent
+for show.
+
+Method call Return value
+
+show. findAdjacent (0,3) 3
+
+## Page 13
+
+show.findAdjacent(1,3) 0orl
+show. findAdjacent(2,2) 1or4
+show. findAdjacent(1,5) -1
+
+Complete method findadjacent.
+
+/** Return the lowest seat number in the specified row for a
+* block of seatsNeeded empty adjacent seats, as described in part (b).
+*/
+
+public int findAdjacent(int row, int seatsNeeded)
+
+STOP
+END OF EXAM

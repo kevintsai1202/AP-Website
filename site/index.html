@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AP CSA Quiz Studio</title>
+    <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+    <div class="page-shell">
+        <header class="hero">
+            <div class="hero__mesh" aria-hidden="true"></div>
+            <div class="hero__copy">
+                <p class="eyebrow">AP Computer Science A / Java</p>
+                <h1>Quiz Studio</h1>
+                <p class="hero__lede">
+                    把模擬試題、詳解與課程主題整理成可互動的學習站。
+                    選擇題可即時判題，申論題可作答後對照完整參考解法。
+                </p>
+                <div class="hero__actions">
+                    <button id="start-section-a" class="button button--primary" type="button">開始 Section I 測驗</button>
+                    <button id="start-section-b" class="button button--ghost" type="button">進入 Section II 解題工坊</button>
+                </div>
+            </div>
+            <aside class="hero__stats">
+                <article class="stat-card">
+                    <span class="stat-card__label">題量</span>
+                    <strong id="stat-total">44 題</strong>
+                    <small>40 題選擇題 + 4 題自由作答</small>
+                </article>
+                <article class="stat-card">
+                    <span class="stat-card__label">學習節奏</span>
+                    <strong>先作答</strong>
+                    <small>再看對錯與詳細解說</small>
+                </article>
+                <article class="stat-card">
+                    <span class="stat-card__label">課程地圖</span>
+                    <strong>Java 核心單元</strong>
+                    <small>字串、多載、繼承、多型、陣列、ArrayList、遞迴</small>
+                </article>
+            </aside>
+        </header>
+
+        <main class="workspace">
+            <aside class="sidebar">
+                <section class="panel panel--compact">
+                    <div class="panel__header">
+                        <p class="eyebrow">Learning Flow</p>
+                        <h2>學習導航</h2>
+                    </div>
+                    <nav class="mode-switch" aria-label="測驗模式">
+                        <button class="mode-chip is-active" data-mode="sectionA" type="button">Section I</button>
+                        <button class="mode-chip" data-mode="sectionB" type="button">Section II</button>
+                    </nav>
+                    <div class="progress-box">
+                        <div class="progress-box__meta">
+                            <span id="progress-label">Section I 進度</span>
+                            <strong id="progress-value">0 / 40</strong>
+                        </div>
+                        <div class="progress-bar" aria-hidden="true">
+                            <div id="progress-fill" class="progress-bar__fill"></div>
+                        </div>
+                    </div>
+                    <dl class="summary-list">
+                        <div>
+                            <dt>目前得分</dt>
+                            <dd id="score-value">0</dd>
+                        </div>
+                        <div>
+                            <dt>答對率</dt>
+                            <dd id="accuracy-value">0%</dd>
+                        </div>
+                        <div>
+                            <dt>課程單元</dt>
+                            <dd id="topic-peek">尚未開始</dd>
+                        </div>
+                    </dl>
+                </section>
+
+                <section class="panel panel--compact panel--glow">
+                    <div class="panel__header">
+                        <p class="eyebrow">Review</p>
+                        <h2>作答紀錄</h2>
+                    </div>
+                    <div id="question-pills" class="question-pills" aria-live="polite"></div>
+                </section>
+            </aside>
+
+            <section class="content">
+                <article id="intro-card" class="panel intro-card">
+                    <div class="panel__header">
+                        <p class="eyebrow">Start Here</p>
+                        <h2>先選一種學習模式</h2>
+                    </div>
+                    <div class="intro-grid">
+                        <button class="mode-card" data-launch="sectionA" type="button">
+                            <span class="mode-card__tag">自動判題</span>
+                            <h3>Section I 選擇題衝刺</h3>
+                            <p>逐題作答後立即顯示對錯、正解與課程主題，完成後可整體複盤。</p>
+                        </button>
+                        <button class="mode-card" data-launch="sectionB" type="button">
+                            <span class="mode-card__tag">詳解工坊</span>
+                            <h3>Section II 自由作答練習</h3>
+                            <p>先寫出你的想法，再查看解題核心、步驟說明與 Java 參考作答。</p>
+                        </button>
+                    </div>
+                </article>
+
+                <article id="question-card" class="panel question-card is-hidden">
+                    <div class="question-card__header">
+                        <div>
+                            <p id="question-kicker" class="eyebrow">Section I</p>
+                            <h2 id="question-title">第 1 題</h2>
+                        </div>
+                        <span id="question-type" class="pill">單選題</span>
+                    </div>
+                    <div id="question-body" class="question-body"></div>
+                    <form id="question-form" class="question-form">
+                        <div id="options-box" class="options-box"></div>
+                        <div id="free-response-box" class="free-response-box is-hidden">
+                            <label class="field-label" for="free-response-input">先寫下你的解題思路或程式草稿</label>
+                            <textarea id="free-response-input" rows="10" placeholder="在這裡輸入你的作答內容"></textarea>
+                        </div>
+                        <div class="form-actions">
+                            <button id="submit-answer" class="button button--primary" type="submit">提交答案</button>
+                            <button id="next-question" class="button button--ghost is-hidden" type="button">下一題</button>
+                        </div>
+                    </form>
+                </article>
+
+                <article id="feedback-card" class="panel feedback-card is-hidden" aria-live="polite">
+                    <div class="feedback-card__header">
+                        <div>
+                            <p class="eyebrow">Result</p>
+                            <h2 id="feedback-title">作答結果</h2>
+                        </div>
+                        <span id="feedback-badge" class="feedback-badge">正確</span>
+                    </div>
+                    <div class="feedback-grid">
+                        <section class="feedback-block">
+                            <h3>結果摘要</h3>
+                            <p id="feedback-summary"></p>
+                        </section>
+                        <section class="feedback-block">
+                            <h3>課程主題</h3>
+                            <div id="feedback-topic" class="tag-list"></div>
+                        </section>
+                    </div>
+                    <details id="explanation-panel" class="explanation-panel">
+                        <summary>展開詳細解說</summary>
+                        <div id="explanation-content" class="explanation-content"></div>
+                    </details>
+                </article>
+
+                <article id="results-card" class="panel results-card is-hidden">
+                    <div class="panel__header">
+                        <p class="eyebrow">Session Summary</p>
+                        <h2 id="results-title">本回合完成</h2>
+                    </div>
+                    <div class="results-overview">
+                        <div class="results-score">
+                            <span>答對題數</span>
+                            <strong id="results-score">0 / 0</strong>
+                        </div>
+                        <div class="results-score">
+                            <span>整體表現</span>
+                            <strong id="results-accuracy">0%</strong>
+                        </div>
+                        <div class="results-score">
+                            <span>建議下一步</span>
+                            <strong id="results-next-step">回看錯題詳解</strong>
+                        </div>
+                    </div>
+                    <div id="review-list" class="review-list"></div>
+                    <div class="form-actions">
+                        <button id="restart-mode" class="button button--primary" type="button">重新開始本模式</button>
+                    </div>
+                </article>
+            </section>
+        </main>
+    </div>
+
+    <script src="./data/quiz-data.js"></script>
+    <script src="./app.js"></script>
+</body>
+</html>

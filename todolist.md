@@ -1,0 +1,25 @@
+# Todo List
+
+- [completed] 更新文件：補齊 `spec.md` 與 `api.md`
+- [completed] 建立 OCR 流程並抽出 PDF 原文
+- [completed] 將考題整理為 Markdown 並翻譯成繁體中文
+- [completed] 驗證輸出完整性與檔案結果
+- [completed] 更新文件：補充參考解答需求
+- [completed] 產出 `Section A` 選擇題答案與解析
+- [completed] 產出 `Section B` 自由作答題參考解答
+- [completed] 建立答案入口檔並驗證完整性
+- [completed] 更新文件：補充詳解與課程主題標註需求
+- [completed] 擴充 `Section A` 詳細解析與課程主題
+- [completed] 擴充 `Section B` 詳解、設計說明與課程主題
+- [completed] 驗證答案入口與詳解完整性
+- [completed] 更新文件：補充互動測驗網站需求
+- [completed] 將題本與詳解轉為網站題庫資料
+- [completed] 開發互動測驗學習網站 UI 與答題流程
+- [completed] 驗證網站互動、資料載入與響應式版面
+- [completed] 更新文件：補充答案校準需求
+- [completed] 逐題檢查 Section I 答案是否符合正確程式結果
+- [completed] 修正 OCR 造成的錯誤選項與對應詳解
+- [completed] 重建網站題庫資料並驗證判題結果
+- [completed] 修正使用者指出的單題 OCR 選項內容
+- [completed] 回寫第 5 題選項 D 為 5
+- [completed] 重建網站題庫資料並驗證第 5 題顯示
