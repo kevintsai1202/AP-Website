@@ -1006,22 +1006,22 @@ window.QUIZ_DATA = {
         },
         {
           "key": "C",
-          "html": "[OCR 不清楚]"
+          "html": "20"
         },
         {
           "key": "D",
-          "html": "[OCR 不清楚]"
+          "html": "100"
         },
         {
           "key": "E",
-          "html": "[OCR 不清楚]"
+          "html": "120"
         }
       ],
       "answer": "A",
       "topic": [
         "二分搜尋（Binary Search）"
       ],
-      "explanationHtml": "<p>已排序的 120 個元素，用最有效率的搜尋方式就是二分搜尋。二分搜尋每次把範圍減半，只要找到最小的 <code>k</code> 使得 <code>2^k &gt;= 120</code> 即可；因為 <code>2^7 = 128</code>，所以最壞情況只需要 7 次比較。</p>"
+      "explanationHtml": "<p>已排序的 120 個元素，用最有效率的搜尋方式就是二分搜尋。二分搜尋每次把範圍減半，只要找到最小的 <code>k</code> 使得 <code>2^k &gt;= 120</code> 即可；因為 <code>2^7 = 128</code>，所以最壞情況只需要 7 次比較。答案為 <strong>A（7）</strong>。</p>"
     },
     {
       "type": "multiple-choice",
@@ -1225,8 +1225,29 @@ window.QUIZ_DATA = {
       "type": "multiple-choice",
       "number": 38,
       "label": "Section I · 第 38 題",
-      "promptHtml": "<p>某個矩陣類別有如下宣告：</p>\n<pre><code class=\"language-java\">private int[][] mat = new int[numRows][numCols];</code></pre>\n<p>考慮下列方法：</p>\n<pre><code class=\"language-java\">public void doSomething()\n{\n    int width = mat[0].length;\n    int numRows = mat.length;\n    for (int row = 0; row &lt; numRows; row++)\n        for (int col = 0; col &lt; width / 2; col++)\n            mat[row][col] = mat[row][width - 1 - col];\n}</code></pre>\n<p>若 <code>mat</code> 目前值為：</p>\n<pre><code class=\"language-text\">123456\n1357911</code></pre>\n<p>呼叫 <code>doSomething()</code> 後，<code>mat</code> 會變成哪一個？</p>\n<p>``<code>text   123321   135531   </code>``</p>\n<p>``<code>text   654456   11977911   </code>``</p>\n<p>``<code>text   654321   1197531   </code>``</p>\n<p>``<code>text   123456   1234656   </code>``</p>\n<p>``<code>text   1357911   1357911   </code>``</p>\n<ul><li>(A)</li><li>(B)</li><li>(C)</li><li>(D)</li><li>(E)</li></ul>",
-      "options": [],
+      "promptHtml": "<p>某個矩陣類別有如下宣告：</p>\n<pre><code class=\"language-java\">private int[][] mat = new int[numRows][numCols];</code></pre>\n<p>考慮下列方法：</p>\n<pre><code class=\"language-java\">public void doSomething()\n{\n    int width = mat[0].length;\n    int numRows = mat.length;\n    for (int row = 0; row &lt; numRows; row++)\n        for (int col = 0; col &lt; width / 2; col++)\n            mat[row][col] = mat[row][width - 1 - col];\n}</code></pre>\n<p>若 <code>mat</code> 目前值為：</p>\n<pre><code class=\"language-text\"> 1   2   3   4   5   6\n 1   3   5   7   9  11</code></pre>\n<p>呼叫 <code>doSomething()</code> 後，<code>mat</code> 會變成哪一個？</p>",
+      "options": [
+        {
+          "key": "A",
+          "html": "<pre><code class=\"language-text\"> 1   2   3   3   2   1\n 1   3   5   5   3   1</code></pre>"
+        },
+        {
+          "key": "B",
+          "html": "<pre><code class=\"language-text\"> 6   5   4   4   5   6\n11   9   7   7   9  11</code></pre>"
+        },
+        {
+          "key": "C",
+          "html": "<pre><code class=\"language-text\"> 6   5   4   3   2   1\n11   9   7   5   3   1</code></pre>"
+        },
+        {
+          "key": "D",
+          "html": "<pre><code class=\"language-text\"> 1   2   3   4   5   6\n 1   3   5   7   9  11</code></pre>"
+        },
+        {
+          "key": "E",
+          "html": "<pre><code class=\"language-text\"> 1   3   5   7   9  11\n 1   3   5   7   9  11</code></pre>"
+        }
+      ],
       "answer": "B",
       "topic": [
         "二維陣列內容更新與鏡像複製"
