@@ -129,6 +129,7 @@
 
     /** 統一切換顯示區塊。 */
     function toggleVisibility(element, shouldHide) {
+        if (!element) return;
         element.classList.toggle("is-hidden", shouldHide);
     }
 
@@ -269,11 +270,11 @@
 
         if (question.type === "multiple-choice") {
             renderOptions(question);
-            toggleVisibility(elements.optionsBox, false);
-            toggleVisibility(elements.freeResponseBox, true);
-        } else {
             toggleVisibility(elements.optionsBox, true);
             toggleVisibility(elements.freeResponseBox, false);
+        } else {
+            toggleVisibility(elements.optionsBox, false);
+            toggleVisibility(elements.freeResponseBox, true);
             elements.freeResponseInput.value = getStoredAnswer(question) || "";
             elements.freeResponseInput.disabled = getStoredCorrectness(question) === "review";
         }
