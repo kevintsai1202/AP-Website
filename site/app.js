@@ -270,11 +270,11 @@
 
         if (question.type === "multiple-choice") {
             renderOptions(question);
-            toggleVisibility(elements.optionsBox, true);
-            toggleVisibility(elements.freeResponseBox, false);
-        } else {
             toggleVisibility(elements.optionsBox, false);
             toggleVisibility(elements.freeResponseBox, true);
+        } else {
+            toggleVisibility(elements.optionsBox, true);
+            toggleVisibility(elements.freeResponseBox, false);
             elements.freeResponseInput.value = getStoredAnswer(question) || "";
             elements.freeResponseInput.disabled = getStoredCorrectness(question) === "review";
         }
