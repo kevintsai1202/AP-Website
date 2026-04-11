@@ -27,11 +27,9 @@ window.QUIZ_DATA = {
           "html": "<code>5 1 3 1 2 1 1 0 0</code>"
         }
       ],
-      "answer": "B",
-      "topic": [
-        "巢狀迴圈（Nested Loops）與條件判斷"
-      ],
-      "explanationHtml": "<p>外層迴圈 <code>h</code> 的值分別為 <code>5, 3, 1</code>。內層迴圈 <code>k</code> 分別為 <code>0, 1, 2</code>。   - 當 <code>h=5</code>：<code>h+k</code> 為 <code>5, 6, 7</code>。偶數為 <code>6</code>，印出 <code>6 </code>。   - 當 <code>h=3</code>：<code>h+k</code> 為 <code>3, 4, 5</code>。偶數為 <code>4</code>，印出 <code>4 </code>。   - 當 <code>h=1</code>：<code>h+k</code> 為 <code>1, 2, 3</code>。偶數為 <code>2</code>，印出 <code>2 </code>。   最終輸出為 <code>6 4 2 </code>。</p>"
+      "answer": "",
+      "topic": [],
+      "explanationHtml": ""
     },
     {
       "type": "multiple-choice",
@@ -60,11 +58,9 @@ window.QUIZ_DATA = {
           "html": "<code>[Hummus, Sushi, Salad, Curry]</code>"
         }
       ],
-      "answer": "A",
-      "topic": [
-        "ArrayList 操作（add, set, remove）"
-      ],
-      "explanationHtml": "<p>1. <code>add(\"Hummus\")</code>, <code>add(\"Soup\")</code>, <code>add(\"Sushi\")</code> -&gt; <code>[Hummus, Soup, Sushi]</code>   2. <code>set(1, \"Empanadas\")</code> -&gt; <code>[Hummus, Empanadas, Sushi]</code>   3. <code>add(0, \"Salad\")</code> -&gt; <code>[Salad, Hummus, Empanadas, Sushi]</code>   4. <code>remove(1)</code> -&gt; 移除 \"Hummus\"，剩下 <code>[Salad, Empanadas, Sushi]</code>   5. <code>add(\"Curry\")</code> -&gt; <code>[Salad, Empanadas, Sushi, Curry]</code></p>"
+      "answer": "",
+      "topic": [],
+      "explanationHtml": ""
     },
     {
       "type": "multiple-choice",
@@ -93,11 +89,9 @@ window.QUIZ_DATA = {
           "html": "I, II 和 III"
         }
       ],
-      "answer": "D",
-      "topic": [
-        "字串處理與陣列/二維陣列遍歷"
-      ],
-      "explanationHtml": "<p>- <code>I</code>：當 <code>i = letters.length</code> (即 4) 時，<code>letters[4]</code> 會導致 <code>ArrayIndexOutOfBoundsException</code>。   - <code>II</code>：正確抓取 \"A\", \"P\", \"C\"，各印 4 次。   - <code>III</code>：正確遍歷二維陣列中的 \"A\", \"P\", \"C\"，各印 4 次。   因此 II 和 III 均可達成目標輸出。</p>"
+      "answer": "",
+      "topic": [],
+      "explanationHtml": ""
     },
     {
       "type": "multiple-choice",
@@ -126,11 +120,9 @@ window.QUIZ_DATA = {
           "html": "<code>Vroom</code> 換行 <code>Remaining Fuel 20</code>"
         }
       ],
-      "answer": "D",
-      "topic": [
-        "繼承、方法覆寫（Overriding）與 `super`"
-      ],
-      "explanationHtml": "<p>呼叫 <code>yacht.start()</code> 時會執行 <code>Boat</code> 的 <code>start()</code>。   1. <code>super.start()</code> 呼叫父類別 <code>Vehicle</code> 的 <code>start()</code>，印出 <code>Vroom</code>。   2. <code>super.changeFuel(-2)</code> 將燃料從 20 減為 18。   3. 接著執行 <code>println(\"Remaining Fuel \" + yacht.getFuel())</code>，印出 <code>Remaining Fuel 18</code>。</p>"
+      "answer": "",
+      "topic": [],
+      "explanationHtml": ""
     },
     {
       "type": "multiple-choice",
@@ -159,11 +151,9 @@ window.QUIZ_DATA = {
           "html": "以上皆不會導致編譯錯誤"
         }
       ],
-      "answer": "C",
-      "topic": [
-        "多型與物件宣告規則（Polymorphism）"
-      ],
-      "explanationHtml": "<p>父類別參考可以指向子類別物件（<code>Vehicle v = new Boat()</code>），但子類別參考不能直接指向父類別物件（<code>Boat b = new Vehicle()</code>），除非進行顯式轉型（且執行期仍可能發生錯誤）。因此 <code>III</code> 會產生編譯錯誤。</p>"
+      "answer": "",
+      "topic": [],
+      "explanationHtml": ""
     },
     {
       "type": "multiple-choice",
@@ -192,11 +182,9 @@ window.QUIZ_DATA = {
           "html": "不會回傳任何值，遞迴會導致堆疊溢位 (Stack Overflow) 錯誤。"
         }
       ],
-      "answer": "E",
-      "topic": [
-        "遞迴（Recursion）"
-      ],
-      "explanationHtml": "<p>在 <code>weird(3)</code> 的回傳值中包含了 <code>weird(num)</code> 本身，且沒有在該項上減少 <code>num</code> 的值（<code>return weird(num - 2) + weird(num - 1) + weird(num)</code>）。這會導致無限遞迴，最終引發 <code>StackOverflowError</code>。</p>"
+      "answer": "",
+      "topic": [],
+      "explanationHtml": ""
     },
     {
       "type": "multiple-choice",
@@ -225,11 +213,9 @@ window.QUIZ_DATA = {
           "html": "<code>if (values[index] &lt; values[index + 1])</code>"
         }
       ],
-      "answer": "A",
-      "topic": [
-        "一維陣列遍歷與邏輯判斷"
-      ],
-      "explanationHtml": "<p>要判斷是否為遞增，通常檢查前一項是否大於後一項。若 <code>values[index] &lt;= values[index - 1]</code> 成立，表示後項不穩定大於前項，應回傳 <code>false</code>。</p>"
+      "answer": "",
+      "topic": [],
+      "explanationHtml": ""
     },
     {
       "type": "multiple-choice",
@@ -258,11 +244,9 @@ window.QUIZ_DATA = {
           "html": "72"
         }
       ],
-      "answer": "C",
-      "topic": [
-        "二維陣列與累加計算"
-      ],
-      "explanationHtml": "<p>矩陣包含 9 個元素，值分別為 <code>0</code> 到 <code>8</code>。總和為 <code>0+1+2+3+4+5+6+7+8 = 36</code>。</p>"
+      "answer": "",
+      "topic": [],
+      "explanationHtml": ""
     },
     {
       "type": "multiple-choice",
@@ -291,11 +275,9 @@ window.QUIZ_DATA = {
           "html": "<code>IndexOutOfBoundsException</code>"
         }
       ],
-      "answer": "B",
-      "topic": [
-        "陣列搜尋與計數器邏輯"
-      ],
-      "explanationHtml": "<p>此方法在尋找陣列中連續出現次數最多的元素。陣列為 <code>{3, 3, 4, 4, 6}</code>。   - <code>3</code> 出現 2 次。   - <code>4</code> 出現 2 次。   由於判斷式是 <code>counter &gt;= maxCounter</code>，後面的 <code>4</code> 會覆蓋 <code>index</code> 的位置到最後一個 <code>4</code>。最終回傳 <code>numberArray[3]</code> 即 <code>4</code>。</p>"
+      "answer": "",
+      "topic": [],
+      "explanationHtml": ""
     },
     {
       "type": "multiple-choice",
@@ -324,11 +306,9 @@ window.QUIZ_DATA = {
           "html": "什麼都不會印出。第一個迴圈是無限迴圈。"
         }
       ],
-      "answer": "D",
-      "topic": [
-        "整數最大值與迴圈邊界"
-      ],
-      "explanationHtml": "<p>第一個迴圈將 <code>number</code> 最終減至 <code>0</code>。第二個迴圈 <code>for (int i = 0; i &gt; 0; i++)</code> 的條件 <code>i &gt; 0</code> 在一開始就不成立（0 不大於 0），因此迴圈不會執行，程式直接結束。</p>"
+      "answer": "",
+      "topic": [],
+      "explanationHtml": ""
     },
     {
       "type": "multiple-choice",
@@ -357,11 +337,9 @@ window.QUIZ_DATA = {
           "html": "<code>Toyota Spectre</code>"
         }
       ],
-      "answer": "A",
-      "topic": [
-        "物件參考（Object References）"
-      ],
-      "explanationHtml": "<p>1. <code>companyCar = myCar;</code> 讓 <code>companyCar</code> 指向 Ford。   2. <code>myCar = new Automobile(\"Kia\", \"Spectre\");</code> 讓 <code>myCar</code> 指向新的 Kia。   3. <code>companyCar.getMake()</code> 為 \"Ford\"，<code>myCar.getModel()</code> 為 \"Spectre\"。總共印出 <code>Ford Spectre</code>。</p>"
+      "answer": "",
+      "topic": [],
+      "explanationHtml": ""
     },
     {
       "type": "multiple-choice",
@@ -390,11 +368,9 @@ window.QUIZ_DATA = {
           "html": "<code>10, 16, 19</code>"
         }
       ],
-      "answer": "B",
-      "topic": [
-        "String `indexOf` 方法"
-      ],
-      "explanationHtml": "<p><code>indexOf</code> 會回傳指定字元第一次出現的索引位置。在 \"AP Computer Science A\" 中，第一個 \"e\" 出現在 \"Computer\" 的結尾，索引為 <code>10</code>。</p>"
+      "answer": "",
+      "topic": [],
+      "explanationHtml": ""
     },
     {
       "type": "multiple-choice",
@@ -423,11 +399,9 @@ window.QUIZ_DATA = {
           "html": "<code>if (value == 1 &amp;&amp; value == 2) count += value;</code>"
         }
       ],
-      "answer": "C",
-      "topic": [
-        "條件分支等價轉換"
-      ],
-      "explanationHtml": "<p>當 <code>value</code> 為 1 時 <code>count</code> 加 1，為 2 時加 2。這等價於 <code>count += value</code> 的條件判斷。</p>"
+      "answer": "",
+      "topic": [],
+      "explanationHtml": ""
     },
     {
       "type": "multiple-choice",
@@ -456,11 +430,9 @@ window.QUIZ_DATA = {
           "html": "I, II 和 III"
         }
       ],
-      "answer": "E",
-      "topic": [
-        "布林邏輯運算"
-      ],
-      "explanationHtml": "<p>I、II、III 三個方法的邏輯在語義上均等價於題目給出的核准規則。</p>"
+      "answer": "",
+      "topic": [],
+      "explanationHtml": ""
     },
     {
       "type": "multiple-choice",
@@ -489,11 +461,9 @@ window.QUIZ_DATA = {
           "html": "<code>\"APAPAPAP\"</code>"
         }
       ],
-      "answer": "C",
-      "topic": [
-        "字串拼接（String Concatenation）"
-      ],
-      "explanationHtml": "<p>- <code>entry2 = entry1;</code> -&gt; <code>entry2</code> 變為 \"ap\"。   - <code>entry1 = \"ap\" + \"ap\";</code> -&gt; <code>entry1</code> 變為 \"apap\"。   - <code>entry3 = \"apap\" + \"ap\";</code> -&gt; <code>entry3</code> 變為 \"apapap\"。</p>"
+      "answer": "",
+      "topic": [],
+      "explanationHtml": ""
     },
     {
       "type": "multiple-choice",
@@ -522,11 +492,9 @@ window.QUIZ_DATA = {
           "html": "<code>for (int index = 0; index &lt; planets.length / 2; index++) { String temp = planets[index]; planets[index] = planets[planets.length - 1 - index]; planets[planets.length - 1 - index] = temp; }</code>"
         }
       ],
-      "answer": "E",
-      "topic": [
-        "陣列反轉演算法"
-      ],
-      "explanationHtml": "<p>標準的反轉演算法是交換第 <code>index</code> 與第 <code>length - 1 - index</code> 個元素，且只需遍歷陣列的一半（即 <code>planets.length / 2</code>）。</p>"
+      "answer": "",
+      "topic": [],
+      "explanationHtml": ""
     },
     {
       "type": "multiple-choice",
@@ -555,11 +523,9 @@ window.QUIZ_DATA = {
           "html": "<code>stop</code>"
         }
       ],
-      "answer": "C",
-      "topic": [
-        "迴圈次數計算"
-      ],
-      "explanationHtml": "<p>從 <code>start</code> 到 <code>stop</code>（包含兩端）的整數個數公式為 <code>stop - start + 1</code>。</p>"
+      "answer": "",
+      "topic": [],
+      "explanationHtml": ""
     },
     {
       "type": "multiple-choice",
@@ -588,11 +554,9 @@ window.QUIZ_DATA = {
           "html": "30 到 50 之間的任何實數 (包含 30 與 50)"
         }
       ],
-      "answer": "B",
-      "topic": [
-        "Math.random() 範圍與整數除法"
-      ],
-      "explanationHtml": "<p>1. <code>Math.random() * 30</code> 範圍 <code>[0, 30)</code>。   2. 加 20 後為 <code>[20, 50)</code>。   3. 轉整數為 <code>20</code> 到 <code>49</code>。   4. <code>num += 5</code> 使範圍變為 <code>25</code> 到 <code>54</code>。   5. <code>num / 5</code>（整數除法）結果分別為 <code>25/5=5</code> 到 <code>54/5=10</code>。因此可能結果為 <code>5</code> 到 <code>10</code> 之間的整數。</p>"
+      "answer": "",
+      "topic": [],
+      "explanationHtml": ""
     },
     {
       "type": "multiple-choice",
@@ -621,11 +585,9 @@ window.QUIZ_DATA = {
           "html": "<code>[c, m, u, e]</code>"
         }
       ],
-      "answer": "B",
-      "topic": [
-        "String `substring` 與 ArrayList 遍歷"
-      ],
-      "explanationHtml": "<p>迴圈中 <code>k</code> 每次增加 2（本身有 <code>k++</code>，迴圈末尾也有 <code>k++</code>）。   - <code>k=0</code>: 加入 <code>word.substring(0)</code> (\"computer\")   - <code>k=2</code>: 加入 <code>word.substring(2)</code> (\"mputer\")   - <code>k=4</code>: 加入 <code>word.substring(4)</code> (\"uter\")   - <code>k=6</code>: 加入 <code>word.substring(6)</code> (\"er\")   結果為 <code>[computer, mputer, uter, er]</code>。</p>"
+      "answer": "",
+      "topic": [],
+      "explanationHtml": ""
     },
     {
       "type": "multiple-choice",
@@ -654,11 +616,9 @@ window.QUIZ_DATA = {
           "html": "<code>return (x + y) % 2 &gt; (y + y) % 2;</code>"
         }
       ],
-      "answer": "D",
-      "topic": [
-        "邏輯比較"
-      ],
-      "explanationHtml": "<p>根據表格內容，只有在 <code>x</code> 等於 <code>y</code> 時才回傳 <code>true</code>，否則為 <code>false</code>。因此 <code>return x == y;</code> 是正確的。</p>\n<p>... (其餘詳解略，此為範例展示)</p>"
+      "answer": "",
+      "topic": [],
+      "explanationHtml": ""
     },
     {
       "type": "multiple-choice",
@@ -686,7 +646,10 @@ window.QUIZ_DATA = {
           "key": "E",
           "html": "此方法不需要 <code>else</code> 區塊。"
         }
-      ]
+      ],
+      "answer": "",
+      "topic": [],
+      "explanationHtml": ""
     },
     {
       "type": "multiple-choice",
@@ -714,7 +677,10 @@ window.QUIZ_DATA = {
           "key": "E",
           "html": "<code>SCSPCSAPCS</code>"
         }
-      ]
+      ],
+      "answer": "",
+      "topic": [],
+      "explanationHtml": ""
     },
     {
       "type": "multiple-choice",
@@ -742,7 +708,10 @@ window.QUIZ_DATA = {
           "key": "E",
           "html": "I, II 和 III"
         }
-      ]
+      ],
+      "answer": "",
+      "topic": [],
+      "explanationHtml": ""
     },
     {
       "type": "multiple-choice",
@@ -770,7 +739,10 @@ window.QUIZ_DATA = {
           "key": "E",
           "html": "編譯錯誤"
         }
-      ]
+      ],
+      "answer": "",
+      "topic": [],
+      "explanationHtml": ""
     },
     {
       "type": "multiple-choice",
@@ -798,7 +770,10 @@ window.QUIZ_DATA = {
           "key": "E",
           "html": "兩者都支援自動裝箱 (Autoboxing)。"
         }
-      ]
+      ],
+      "answer": "",
+      "topic": [],
+      "explanationHtml": ""
     },
     {
       "type": "multiple-choice",
@@ -826,7 +801,10 @@ window.QUIZ_DATA = {
           "key": "E",
           "html": "<code>{2, 2, 3, 4, 5}</code>"
         }
-      ]
+      ],
+      "answer": "",
+      "topic": [],
+      "explanationHtml": ""
     },
     {
       "type": "multiple-choice",
@@ -854,7 +832,10 @@ window.QUIZ_DATA = {
           "key": "E",
           "html": "所有的類別預設都繼承自 <code>String</code> 類別。"
         }
-      ]
+      ],
+      "answer": "",
+      "topic": [],
+      "explanationHtml": ""
     },
     {
       "type": "multiple-choice",
@@ -882,7 +863,10 @@ window.QUIZ_DATA = {
           "key": "E",
           "html": "<code>O WORLD</code>"
         }
-      ]
+      ],
+      "answer": "",
+      "topic": [],
+      "explanationHtml": ""
     },
     {
       "type": "multiple-choice",
@@ -910,7 +894,10 @@ window.QUIZ_DATA = {
           "key": "E",
           "html": "編譯錯誤"
         }
-      ]
+      ],
+      "answer": "",
+      "topic": [],
+      "explanationHtml": ""
     },
     {
       "type": "multiple-choice",
@@ -938,7 +925,10 @@ window.QUIZ_DATA = {
           "key": "E",
           "html": "執行時拋出例外。"
         }
-      ]
+      ],
+      "answer": "",
+      "topic": [],
+      "explanationHtml": ""
     },
     {
       "type": "multiple-choice",
@@ -966,7 +956,10 @@ window.QUIZ_DATA = {
           "key": "E",
           "html": "<code>ArrayIndexOutOfBoundsException</code>"
         }
-      ]
+      ],
+      "answer": "",
+      "topic": [],
+      "explanationHtml": ""
     },
     {
       "type": "multiple-choice",
@@ -994,7 +987,10 @@ window.QUIZ_DATA = {
           "key": "E",
           "html": "<code>void</code>"
         }
-      ]
+      ],
+      "answer": "",
+      "topic": [],
+      "explanationHtml": ""
     },
     {
       "type": "multiple-choice",
@@ -1022,7 +1018,10 @@ window.QUIZ_DATA = {
           "key": "E",
           "html": "0.3"
         }
-      ]
+      ],
+      "answer": "",
+      "topic": [],
+      "explanationHtml": ""
     },
     {
       "type": "multiple-choice",
@@ -1050,7 +1049,10 @@ window.QUIZ_DATA = {
           "key": "E",
           "html": "介面可以用來定義一組共同的行為。"
         }
-      ]
+      ],
+      "answer": "",
+      "topic": [],
+      "explanationHtml": ""
     },
     {
       "type": "multiple-choice",
@@ -1078,7 +1080,10 @@ window.QUIZ_DATA = {
           "key": "E",
           "html": "<code>String student = names[(int) (Math.random() * (names.length + 1))];</code>"
         }
-      ]
+      ],
+      "answer": "",
+      "topic": [],
+      "explanationHtml": ""
     },
     {
       "type": "multiple-choice",
@@ -1106,7 +1111,10 @@ window.QUIZ_DATA = {
           "key": "E",
           "html": "I, II 和 III"
         }
-      ]
+      ],
+      "answer": "",
+      "topic": [],
+      "explanationHtml": ""
     },
     {
       "type": "multiple-choice",
@@ -1134,7 +1142,10 @@ window.QUIZ_DATA = {
           "key": "E",
           "html": "參考遺失"
         }
-      ]
+      ],
+      "answer": "",
+      "topic": [],
+      "explanationHtml": ""
     },
     {
       "type": "multiple-choice",
@@ -1162,7 +1173,10 @@ window.QUIZ_DATA = {
           "key": "E",
           "html": "以上皆非"
         }
-      ]
+      ],
+      "answer": "",
+      "topic": [],
+      "explanationHtml": ""
     },
     {
       "type": "multiple-choice",
@@ -1190,7 +1204,10 @@ window.QUIZ_DATA = {
           "key": "E",
           "html": "必須先轉型為 House 才能呼叫 getSqFeet()"
         }
-      ]
+      ],
+      "answer": "",
+      "topic": [],
+      "explanationHtml": ""
     },
     {
       "type": "multiple-choice",
@@ -1218,7 +1235,10 @@ window.QUIZ_DATA = {
           "key": "E",
           "html": "編譯錯誤，因為 <code>House</code> 的 <code>getSize</code> 覆寫了父類別。"
         }
-      ]
+      ],
+      "answer": "",
+      "topic": [],
+      "explanationHtml": ""
     }
   ],
   "sectionB": []

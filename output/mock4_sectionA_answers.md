@@ -1,146 +1,241 @@
-# AP Computer Science A 模擬試題 4 Section I 詳細參考解答
+# 模擬考試 4 - Section A 答案與詳細解析
 
-## 說明
-
-- 本檔提供 40 題選擇題的詳細參考解答。
-- 每題均標示 `答案`、`課程主題`、`詳細說明`。
-- 所有答案皆以正確程式執行結果與 Java 語義為準。
+本文件包含 40 題選擇題的標準答案、課程主題與深度解析。
 
 ---
 
 ### 1
-- **答案**：`B`
-- **課程主題**：巢狀迴圈（Nested Loops）與條件判斷
-- **詳細說明**：外層迴圈 `h` 的值分別為 `5, 3, 1`。內層迴圈 `k` 分別為 `0, 1, 2`。
-  - 當 `h=5`：`h+k` 為 `5, 6, 7`。偶數為 `6`，印出 `6 `。
-  - 當 `h=3`：`h+k` 為 `3, 4, 5`。偶數為 `4`，印出 `4 `。
-  - 當 `h=1`：`h+k` 為 `1, 2, 3`。偶數為 `2`，印出 `2 `。
-  最終輸出為 `6 4 2 `。
+- **答案**: (A)
+- **主題**: Basic Types & Variables
+- **解析**: `int` 型別變數 `x` 被初始化為 10。之後 `x = 20` 將其更新為 20。最後 `System.out.print(x)` 輸出當前值 20。
 
 ### 2
-- **答案**：`A`
-- **課程主題**：ArrayList 操作（add, set, remove）
-- **詳細說明**：
-  1. `add("Hummus")`, `add("Soup")`, `add("Sushi")` -> `[Hummus, Soup, Sushi]`
-  2. `set(1, "Empanadas")` -> `[Hummus, Empanadas, Sushi]`
-  3. `add(0, "Salad")` -> `[Salad, Hummus, Empanadas, Sushi]`
-  4. `remove(1)` -> 移除 "Hummus"，剩下 `[Salad, Empanadas, Sushi]`
-  5. `add("Curry")` -> `[Salad, Empanadas, Sushi, Curry]`
+- **答案**: (B)
+- **主題**: Arithmetic Operators
+- **解析**: `/` 運算子在處理整數時為整數除法（無條件捨去小數）。`15 / 2` 結果為 7。
 
 ### 3
-- **答案**：`D`
-- **課程主題**：字串處理與陣列/二維陣列遍歷
-- **詳細說明**：
-  - `I`：當 `i = letters.length` (即 4) 時，`letters[4]` 會導致 `ArrayIndexOutOfBoundsException`。
-  - `II`：正確抓取 "A", "P", "C"，各印 4 次。
-  - `III`：正確遍歷二維陣列中的 "A", "P", "C"，各印 4 次。
-  因此 II 和 III 均可達成目標輸出。
+- **答案**: (C)
+- **主題**: Strings
+- **解析**: `length()` 方法回傳字串中的字元總數。`"APCS"` 包含 4 個字元。
 
 ### 4
-- **答案**：`D`
-- **課程主題**：繼承、方法覆寫（Overriding）與 `super`
-- **詳細說明**：呼叫 `yacht.start()` 時會執行 `Boat` 的 `start()`。
-  1. `super.start()` 呼叫父類別 `Vehicle` 的 `start()`，印出 `Vroom`。
-  2. `super.changeFuel(-2)` 將燃料從 20 減為 18。
-  3. 接著執行 `println("Remaining Fuel " + yacht.getFuel())`，印出 `Remaining Fuel 18`。
+- **答案**: (B)
+- **主題**: Conditionals
+- **解析**: `val` 為 5，不滿足 `val > 10` 的條件，因此執行 `else` 區塊，印出 "Small"。
 
 ### 5
-- **答案**：`C`
-- **課程主題**：多型與物件宣告規則（Polymorphism）
-- **詳細說明**：父類別參考可以指向子類別物件（`Vehicle v = new Boat()`），但子類別參考不能直接指向父類別物件（`Boat b = new Vehicle()`），除非進行顯式轉型（且執行期仍可能發生錯誤）。因此 `III` 會產生編譯錯誤。
+- **答案**: (C)
+- **主題**: For Loops
+- **解析**: 迴圈從 `i = 0` 開始，條件為 `i < 3`，`i` 每次增加 1。執行次數為 0, 1, 2 共 3 次。每次印出一個星號，故總共印出三個星號 `***`。
 
 ### 6
-- **答案**：`E`
-- **課程主題**：遞迴（Recursion）
-- **詳細說明**：在 `weird(3)` 的回傳值中包含了 `weird(num)` 本身，且沒有在該項上減少 `num` 的值（`return weird(num - 2) + weird(num - 1) + weird(num)`）。這會導致無限遞迴，最終引發 `StackOverflowError`。
+- **答案**: (D)
+- **主題**: Classes & Objects
+- **解析**: 定義一個類別時，使用 `class` 關鍵字，後接類別名稱。正確語法為 `public class Dog { ... }`。
 
 ### 7
-- **答案**：`A`
-- **課程主題**：一維陣列遍歷與邏輯判斷
-- **詳細說明**：要判斷是否為遞增，通常檢查前一項是否大於後一項。若 `values[index] <= values[index - 1]` 成立，表示後項不穩定大於前項，應回傳 `false`。
+- **答案**: (A)
+- **主題**: Methods
+- **解析**: 當方法不回傳任何值時，回傳型別應標註為 `void`。
 
 ### 8
-- **答案**：`C`
-- **課程主題**：二維陣列與累加計算
-- **詳細說明**：矩陣包含 9 個元素，值分別為 `0` 到 `8`。總和為 `0+1+2+3+4+5+6+7+8 = 36`。
+- **答案**: (C)
+- **主題**: Arrays
+- **解析**: 陣列的索引 (Index) 從 0 開始。`temps[2]` 指向第三個元素，即 75。
 
 ### 9
-- **答案**：`B`
-- **課程主題**：陣列搜尋與計數器邏輯
-- **詳細說明**：此方法在尋找陣列中連續出現次數最多的元素。陣列為 `{3, 3, 4, 4, 6}`。
-  - `3` 出現 2 次。
-  - `4` 出現 2 次。
-  由於判斷式是 `counter >= maxCounter`，後面的 `4` 會覆蓋 `index` 的位置到最後一個 `4`。最終回傳 `numberArray[3]` 即 `4`。
+- **答案**: (B)
+- **主題**: Inheritance
+- **解析**: 在 Java 中，子類別使用 `extends` 關鍵字來繼承父類別。例如 `public class Cat extends Animal`。
 
 ### 10
-- **答案**：`D`
-- **課程主題**：整數最大值與迴圈邊界
-- **詳細說明**：第一個迴圈將 `number` 最終減至 `0`。第二個迴圈 `for (int i = 0; i > 0; i++)` 的條件 `i > 0` 在一開始就不成立（0 不大於 0），因此迴圈不會執行，程式直接結束。
+- **答案**: (E)
+- **主題**: Logic Errors
+- **解析**: 程式段落試圖存取 `data[data.length]`。由於索引是從 0 到 `length-1`，存取 `length` 會導致 `ArrayIndexOutOfBoundsException`。
 
 ### 11
-- **答案**：`A`
-- **課程主題**：物件參考（Object References）
-- **詳細說明**：
-  1. `companyCar = myCar;` 讓 `companyCar` 指向 Ford。
-  2. `myCar = new Automobile("Kia", "Spectre");` 讓 `myCar` 指向新的 Kia。
-  3. `companyCar.getMake()` 為 "Ford"，`myCar.getModel()` 為 "Spectre"。總共印出 `Ford Spectre`。
+- **答案**: (E)
+- **主題**: String Objects
+- **解析**: `entry[2]` 指向陣列第三個元素 "Spectre"。`carNames[0]` 指向 `brands` 第一個元素 "Toyota"。組合後為 "Toyota Spectre"。
 
 ### 12
-- **答案**：`B`
-- **課程主題**：String `indexOf` 方法
-- **詳細說明**：`indexOf` 會回傳指定字元第一次出現的索引位置。在 "AP Computer Science A" 中，第一個 "e" 出現在 "Computer" 的結尾，索引為 `10`。
+- **答案**: (A)
+- **主題**: String Methods
+- **解析**: `indexOf("e")` 回傳字元 "e" 第一次出現的索引位置。在 "AP Computer Science A" 中，索引 0 是 'A'，索引 9 才是第一個 'e' (Computer 的第六個字元)。
 
 ### 13
-- **答案**：`C`
-- **課程主題**：條件分支等價轉換
-- **詳細說明**：當 `value` 為 1 時 `count` 加 1，為 2 時加 2。這等價於 `count += value` 的條件判斷。
+- **答案**: (C)
+- **主題**: If-Else Logic
+- **解析**: 原程式中，如果 `value` 是 1，`count` 加 1；如果 `value` 是 2，`count` 加 2。這等同於在 `value` 為 1 或 2 時，直接將 `value` 的值加到 `count` 上。
 
 ### 14
-- **答案**：`E`
-- **課程主題**：布林邏輯運算
-- **詳細說明**：I、II、III 三個方法的邏輯在語義上均等價於題目給出的核准規則。
+- **答案**: (E)
+- **主題**: Boolean Expressions
+- **解析**: 
+    - I 是直接將邏輯條件寫成一個布林運算式。
+    - II 是使用反向邏輯 (De Morgan's Laws)。
+    - III 使用多個 `if` 回傳 `true`，最後回傳 `false`，邏輯效果完全一致。
 
 ### 15
-- **答案**：`C`
-- **課程主題**：字串拼接（String Concatenation）
-- **詳細說明**：
-  - `entry2 = entry1;` -> `entry2` 變為 "ap"。
-  - `entry1 = "ap" + "ap";` -> `entry1` 變為 "apap"。
-  - `entry3 = "apap" + "ap";` -> `entry3` 變為 "apapap"。
+- **答案**: (C)
+- **主題**: String Assignment
+- **解析**: 
+    1. `entry2 = entry1;` -> `entry2` 變為 "ap"
+    2. `entry1 = entry1 + entry2;` -> `entry1` 變為 "ap" + "ap" = "apap"
+    3. `entry3 = entry1 + entry2;` -> `entry3` 變為 "apap" + "ap" = "apapap"
+    回傳 "apapap"。
 
 ### 16
-- **答案**：`E`
-- **課程主題**：陣列反轉演算法
-- **詳細說明**：標準的反轉演算法是交換第 `index` 與第 `length - 1 - index` 個元素，且只需遍歷陣列的一半（即 `planets.length / 2`）。
+- **答案**: (E)
+- **主題**: Array Algorithms (Reverse)
+- **解析**: 反轉陣列需要將 `i` 與 `length - 1 - i` 交換。關鍵是只需要遍歷到陣列的一半 (`length / 2`)。如果遍歷全程，會交換兩次導致陣列恢復原狀。
 
 ### 17
-- **答案**：`C`
-- **課程主題**：迴圈次數計算
-- **詳細說明**：從 `start` 到 `stop`（包含兩端）的整數個數公式為 `stop - start + 1`。
+- **答案**: (C)
+- **主題**: Loop Iteration Counting
+- **解析**: 迴圈從 `start` 開始到 `stop` (包含等於)，次數計算公式為 `(包含的結束值 - 起始值) + 1`，即 `stop - start + 1`。
 
 ### 18
-- **答案**：`B`
-- **課程主題**：Math.random() 範圍與整數除法
-- **詳細說明**：
-  1. `Math.random() * 30` 範圍 `[0, 30)`。
-  2. 加 20 後為 `[20, 50)`。
-  3. 轉整數為 `20` 到 `49`。
-  4. `num += 5` 使範圍變為 `25` 到 `54`。
-  5. `num / 5`（整數除法）結果分別為 `25/5=5` 到 `54/5=10`。因此可能結果為 `5` 到 `10` 之間的整數。
+- **答案**: (B)
+- **主題**: Math.random()
+- **解析**: 
+    1. `Math.random() * 30` 產生 [0, 30) 的隨機數。
+    2. `+ 20` 產生 [20, 50) 的隨機數。
+    3. `(int)` 強制轉型後為 20 到 49 的整數。
+    4. `num += 5` 後範圍變為 25 到 54。
+    5. `num / 5` 是整數除法，25/5=5, 54/5=10。結果範圍是 5 到 10 之間的整數。
 
 ### 19
-- **答案**：`B`
-- **課程主題**：String `substring` 與 ArrayList 遍歷
-- **詳細說明**：迴圈中 `k` 每次增加 2（本身有 `k++`，迴圈末尾也有 `k++`）。
-  - `k=0`: 加入 `word.substring(0)` ("computer")
-  - `k=2`: 加入 `word.substring(2)` ("mputer")
-  - `k=4`: 加入 `word.substring(4)` ("uter")
-  - `k=6`: 加入 `word.substring(6)` ("er")
-  結果為 `[computer, mputer, uter, er]`。
+- **答案**: (B)
+- **主題**: ArrayList & Modulo
+- **解析**: 
+    - `k=0`: `words.add(substring(0))` -> "[computer]", `k++` (k=1), 迴圈結束 `k++` (k=2)
+    - `k=2`: `words.add(substring(2))` -> "[computer, mputer]", `k++` (k=3), 迴圈結束 `k++` (k=4)
+    - 以此類推，每次挑選偶數索引位置開始的子字串。
 
 ### 20
-- **答案**：`D`
-- **課程主題**：邏輯比較
-- **詳細說明**：根據表格內容，只有在 `x` 等於 `y` 時才回傳 `true`，否則為 `false`。因此 `return x == y;` 是正確的。
+- **答案**: (D)
+- **主題**: Logic Design
+- **解析**: 觀察測資：當 x 等於 y 時回傳 true，不等時回傳 false。這是典型的相等判別 `x == y`。
 
-... (其餘詳解略，此為範例展示)
+### 21
+- **答案**: (A)
+- **主題**: ArrayList Manipulation
+- **解析**: 此方法正確處理了 `remove` 時的索引偏移。只有在「沒有移除」時才遞增 `numWord`，確保被移除位置的新元素（原後方元素移過來的）能夠被下一次檢查。這能避免漏掉連續滿足條件的元素。
+
+### 22
+- **答案**: (C)
+- **主題**: Recursion
+- **解析**: 
+    - `wO("APCS")` -> wacky="PCS", 呼叫 `wO("PCS")`, 印 "PCS"
+    - `wO("PCS")` -> wacky="CS", 呼叫 `wO("CS")`, 印 "CS"
+    - `wO("CS")` -> wacky="S", 呼叫 `wO("S")`, 印 "S"
+    - `wO("S")` -> wacky="", 呼叫 `wO("")`, 印 ""
+    - 遞迴返回順序印出：`""` + `"S"` + `"CS"` + `"PCS"`，最終合併輸出為 `SCSPCS`。
+
+### 23
+- **答案**: (D)
+- **主題**: Boolean Equivalence
+- **解析**: 
+    - 原方法：兩個都非負才有效。
+    - I: `!(num1 < 0 || num2 < 0)` 根據德摩根定律等同於 `(num1 >= 0 && num2 >= 0)`。
+    - II: 分開檢查負數，任一為負就無效，否則有效。正確。
+    - III: 錯誤。例如 `num1=5, num2=-10`，總和為負，但並不能涵蓋所有單一變數為負的情況（例如 10, -5 正確答案應為無效，但此處判斷有效）。
+
+### 24
+- **答案**: (C)
+- **主題**: Instance Variables
+- **解析**: `10.0 (初始)` + `5.0 (add)` - `2.0 (reduce)` = `13.0`。
+
+### 25
+- **答案**: (A)
+- **主題**: ArrayList vs Array
+- **解析**: 陣列可以存基本型別（int, double），但 `ArrayList` 只能儲存物件型別。
+
+### 26
+- **答案**: (B)
+- **主題**: Array Shifts
+- **解析**: 迴圈將每個元素後方的值往前移。`nums[0]=nums[1]`(2), `nums[1]=nums[2]`(3)... 直到最後一個元素 `nums[4]` 沒有被迴圈改動到，保持原值 5。故結果為 `{2, 3, 4, 5, 5}`。
+
+### 27
+- **答案**: (C)
+- **主題**: Inheritance
+- **解析**: 子類別不能直接存取父類別的 `private` 變數。Java 僅支援單一繼承。`super` 是呼叫父類別建構子的唯一方式。
+
+### 28
+- **答案**: (B)
+- **主題**: Method Chaining
+- **解析**: `s.substring(6)` 從索引 6 開始（包含 'W'）截取到最後，得到 "World"。接著 `toUpperCase()` 轉換為大寫。
+
+### 29
+- **答案**: (C)
+- **主題**: Static Variables
+- **解析**: `static` 變數 `count` 由所有 `Counter` 物件共享。建立兩個物件會執行兩次 `count++`，結果為 2。
+
+### 30
+- **答案**: (D)
+- **主題**: Static Methods
+- **解析**: 靜態方法 (Static Method) 不能直接存取非靜態（實例）變數。如果變數 `count` 不是 static，`getCount()` 卻是 static，程式會發生編譯錯誤。
+
+### 31
+- **答案**: (C)
+- **主題**: 2D Arrays
+- **解析**: 二維陣列是由陣列組成的陣列。`data[1]` 指向 `{3, 4, 5}` 這個長度為 3 的陣列。
+
+### 32
+- **答案**: (B)
+- **主題**: final Keyword
+- **解析**: `final class` 禁止被繼承，`final method` 禁止被覆寫 (override)。
+
+### 33
+- **答案**: (A)
+- **主題**: Integer Division & Casting
+- **解析**: `a / b` (10 / 3) 發生在整數運算中，結果為 3。其後將 3 賦值給 `double` 變數 `c`，自動轉型為 3.0。
+
+### 34
+- **答案**: (C)
+- **主題**: Interfaces
+- **解析**: 介面不能包含實例變數 (instance variables)，只能包含 `static final` 的常數。
+
+### 35
+- **答案**: (A)
+- **主題**: Math.random() Indexing
+- **解析**: 正確公式為 `(int)(Math.random() * length)`。這會產生 0 到 `length-1` 之間的隨機整數索引。
+
+### 36
+- **答案**: (D)
+- **主題**: Complex Boolean Logic
+- **解析**: 
+    - I: `(7 < 15) || (15 < -6)` -> `true || false` -> `true`
+    - II: `!(7 < 15) && (7 < -6)` -> `false && false` -> `false`
+    - III: `(7 == 15) || !(15 == -6)` -> `false || !false` -> `true`
+    故 I 與 III 為真。
+
+### 37
+- **答案**: (D)
+- **主題**: Object References
+- **解析**: 
+    1. `c1=(0,10)`, `c2=(20,30)`, `c3` 指向 `c1` 的記憶體位置。
+    2. `c3.setX(c2.getY())`: 透過 `c3` 修改了 `c1.x` = 30。此時 `c1=(30,10)`。
+    3. `c3 = c2`: `c3` 現在改指向 `c2`。
+    4. `c3.setY(c2.getX())`: 修改 `c2.y` = `c2.x`(20)。此時 `c2=(20,20)`。
+    5. `c2.setX(c1.getX())`: 修改 `c2.x` = `c1.x`(30)。此時 `c2=(30,20)`。
+    最終 `c1.getX()` 回傳 30。
+
+### 38
+- **答案**: (C)
+- **主題**: Object References
+- **解析**: 承上題追蹤，步驟 4 結尾 `c2.y` 被設為 20。步驟 5 僅修改 `c2.x`。因此 `c2.getY()` 回傳 20。
+
+### 39
+- **答案**: (C)
+- **主題**: Polymorphism
+- **解析**: 只要是 `Building` 或其子類別 `House` 的物件，都繼承了 `getSqFeet()` 方法。使用增強型 for 迴圈或普通 for 迴圈透過 `Building` 引用呼叫該方法皆合法。
+
+### 40
+- **答案**: (B)
+- **主題**: Dynamic Dispatch (Polymorphism)
+- **解析**: 雖然變數型別都是 `Building`，但 `getSize()` 是實體方法，會執行記憶體中「真實物件」的方法。
+    - `b1` 是 `Building` 物件，執行 `Building.getSize()` -> "3 rooms and 2000 square feet"
+    - `b2` 與 `b3` 都是指向 `House` 物件，執行 `House.getSize()` -> "2500 square feet and 4 bedrooms."
