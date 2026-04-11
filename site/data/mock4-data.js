@@ -27,11 +27,11 @@ window.QUIZ_DATA = {
           "html": "<code>5 1 3 1 2 1 1 0 0</code>"
         }
       ],
-      "answer": "A",
+      "answer": "B",
       "topic": [
-        "Basic Types & Variables"
+        "Nested Loops"
       ],
-      "explanationHtml": "<p><code>int</code> 型別變數 <code>x</code> 被初始化為 10。之後 <code>x = 20</code> 將其更新為 20。最後 <code>System.out.print(x)</code> 輸出當前值 20。</p>"
+      "explanationHtml": "<p>外層迴圈 <code>h</code> 依序為 5, 3, 1（每次減 2，直到 <code>h &lt; 0</code>）。內層 <code>k</code> 為 0, 1, 2。只有當 <code>(h + k) % 2 == 0</code> 時才印出 <code>h+k</code>：<br>h=5: k=1 → 6%2=0 → 印 6；h=3: k=1 → 4%2=0 → 印 4；h=1: k=1 → 2%2=0 → 印 2。輸出為 <code>6 4 2</code>。</p>"
     },
     {
       "type": "multiple-choice",
@@ -60,11 +60,11 @@ window.QUIZ_DATA = {
           "html": "<code>[Hummus, Sushi, Salad, Curry]</code>"
         }
       ],
-      "answer": "B",
+      "answer": "A",
       "topic": [
-        "Arithmetic Operators"
+        "ArrayList Methods"
       ],
-      "explanationHtml": "<p><code>/</code> 運算子在處理整數時為整數除法（無條件捨去小數）。<code>15 / 2</code> 結果為 7。</p>"
+      "explanationHtml": "<p>逐步追蹤：add(\"Hummus\") → [Hummus]；add(\"Soup\") → [Hummus, Soup]；add(\"Sushi\") → [Hummus, Soup, Sushi]；set(1, \"Empanadas\") → [Hummus, Empanadas, Sushi]；add(0, \"Salad\") → [Salad, Hummus, Empanadas, Sushi]；remove(1) 移除索引 1 的 \"Hummus\" → [Salad, Empanadas, Sushi]；add(\"Curry\") → [Salad, Empanadas, Sushi, Curry]。</p>"
     },
     {
       "type": "multiple-choice",
@@ -93,11 +93,11 @@ window.QUIZ_DATA = {
           "html": "I, II 和 III"
         }
       ],
-      "answer": "C",
+      "answer": "D",
       "topic": [
-        "Strings"
+        "Loops & Strings"
       ],
-      "explanationHtml": "<p><code>length()</code> 方法回傳字串中的字元總數。<code>\"APCS\"</code> 包含 4 個字元。</p>"
+      "explanationHtml": "<p>片段 I：迴圈從 <code>i = letters.length = 4</code> 開始，第一次執行 <code>letters[4]</code> 即超出範圍，拋出 <code>ArrayIndexOutOfBoundsException</code>，不產生輸出。<br>片段 II：對 \"A\", \"P\", \"C\"（跳過 \"S\"）各印 4 次，能產生 AAAAPPPPCCCC。<br>片段 III：對 \"A\", \"P\", \"C\"（跳過 \"S\"）各印 4 次，同樣產生 AAAAPPPPCCCC。<br>故 II 和 III 均正確，答案為 D。</p>"
     },
     {
       "type": "multiple-choice",
@@ -126,11 +126,11 @@ window.QUIZ_DATA = {
           "html": "<code>Vroom</code> 換行 <code>Remaining Fuel 20</code>"
         }
       ],
-      "answer": "B",
+      "answer": "A",
       "topic": [
-        "Conditionals"
+        "Inheritance & super"
       ],
-      "explanationHtml": "<p><code>val</code> 為 5，不滿足 <code>val &gt; 10</code> 的條件，因此執行 <code>else</code> 區塊，印出 \"Small\"。</p>"
+      "explanationHtml": "<p>呼叫 <code>yacht.start()</code> 執行 <code>Boat.start()</code>：第一行 <code>super.start()</code> 呼叫 <code>Vehicle.start()</code>，印出 \"Vroom\"；第二行 <code>super.changeFuel(-2)</code> 修改燃料但不產生輸出。因此 <code>yacht.start()</code> 只印出 <code>Vroom</code>。</p>"
     },
     {
       "type": "multiple-choice",
@@ -192,11 +192,11 @@ window.QUIZ_DATA = {
           "html": "不會回傳任何值，遞迴會導致堆疊溢位 (Stack Overflow) 錯誤。"
         }
       ],
-      "answer": "D",
+      "answer": "E",
       "topic": [
-        "Classes & Objects"
+        "Recursion"
       ],
-      "explanationHtml": "<p>定義一個類別時，使用 <code>class</code> 關鍵字，後接類別名稱。正確語法為 <code>public class Dog { ... }</code>。</p>"
+      "explanationHtml": "<p><code>weird(3)</code> 展開為 <code>weird(1) + weird(2) + weird(3)</code>。其中 <code>weird(3)</code> 又呼叫自己，且 <code>num = 3 &gt; 0</code> 永遠不觸發 base case，造成無限遞迴，最終導致 <code>StackOverflowError</code>。</p>"
     },
     {
       "type": "multiple-choice",
@@ -324,11 +324,11 @@ window.QUIZ_DATA = {
           "html": "什麼都不會印出。第一個迴圈是無限迴圈。"
         }
       ],
-      "answer": "E",
+      "answer": "D",
       "topic": [
-        "Logic Errors"
+        "Loop Analysis"
       ],
-      "explanationHtml": "<p>程式段落試圖存取 <code>data[data.length]</code>。由於索引是從 0 到 <code>length-1</code>，存取 <code>length</code> 會導致 <code>ArrayIndexOutOfBoundsException</code>。</p>"
+      "explanationHtml": "<p><code>while</code> 迴圈每次將 <code>number</code> 除以 2（整數除法），最終 1/2=0，迴圈正常結束。結束後 <code>number = 0</code>。<code>for</code> 迴圈從 <code>i = 0</code> 開始，條件 <code>0 &gt; 0</code> 為 false，迴圈從未執行。因此什麼都不印出，程式正常終止。</p>"
     },
     {
       "type": "multiple-choice",
@@ -357,11 +357,11 @@ window.QUIZ_DATA = {
           "html": "<code>Toyota Spectre</code>"
         }
       ],
-      "answer": "E",
+      "answer": "A",
       "topic": [
-        "String Objects"
+        "Object References"
       ],
-      "explanationHtml": "<p><code>entry[2]</code> 指向陣列第三個元素 \"Spectre\"。<code>carNames[0]</code> 指向 <code>brands</code> 第一個元素 \"Toyota\"。組合後為 \"Toyota Spectre\"。</p>"
+      "explanationHtml": "<p>追蹤參考：<code>myCar → [Ford, Fusion]</code>；<code>companyCar = myCar</code> 後 companyCar 也指向同一物件 [Ford, Fusion]；接著 <code>myCar = new Automobile(\"Kia\", \"Spectre\")</code> 讓 myCar 指向新物件，但 companyCar 仍指向 [Ford, Fusion]。故 <code>companyCar.getMake() = \"Ford\"</code>，<code>myCar.getModel() = \"Spectre\"</code>，輸出 \"Ford Spectre\"。</p>"
     },
     {
       "type": "multiple-choice",
