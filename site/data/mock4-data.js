@@ -27,9 +27,11 @@ window.QUIZ_DATA = {
           "html": "<code>5 1 3 1 2 1 1 0 0</code>"
         }
       ],
-      "answer": "",
-      "topic": [],
-      "explanationHtml": ""
+      "answer": "A",
+      "topic": [
+        "Basic Types & Variables"
+      ],
+      "explanationHtml": "<p><code>int</code> 型別變數 <code>x</code> 被初始化為 10。之後 <code>x = 20</code> 將其更新為 20。最後 <code>System.out.print(x)</code> 輸出當前值 20。</p>"
     },
     {
       "type": "multiple-choice",
@@ -58,9 +60,11 @@ window.QUIZ_DATA = {
           "html": "<code>[Hummus, Sushi, Salad, Curry]</code>"
         }
       ],
-      "answer": "",
-      "topic": [],
-      "explanationHtml": ""
+      "answer": "B",
+      "topic": [
+        "Arithmetic Operators"
+      ],
+      "explanationHtml": "<p><code>/</code> 運算子在處理整數時為整數除法（無條件捨去小數）。<code>15 / 2</code> 結果為 7。</p>"
     },
     {
       "type": "multiple-choice",
@@ -89,9 +93,11 @@ window.QUIZ_DATA = {
           "html": "I, II 和 III"
         }
       ],
-      "answer": "",
-      "topic": [],
-      "explanationHtml": ""
+      "answer": "C",
+      "topic": [
+        "Strings"
+      ],
+      "explanationHtml": "<p><code>length()</code> 方法回傳字串中的字元總數。<code>\"APCS\"</code> 包含 4 個字元。</p>"
     },
     {
       "type": "multiple-choice",
@@ -120,9 +126,11 @@ window.QUIZ_DATA = {
           "html": "<code>Vroom</code> 換行 <code>Remaining Fuel 20</code>"
         }
       ],
-      "answer": "",
-      "topic": [],
-      "explanationHtml": ""
+      "answer": "B",
+      "topic": [
+        "Conditionals"
+      ],
+      "explanationHtml": "<p><code>val</code> 為 5，不滿足 <code>val &gt; 10</code> 的條件，因此執行 <code>else</code> 區塊，印出 \"Small\"。</p>"
     },
     {
       "type": "multiple-choice",
@@ -151,9 +159,11 @@ window.QUIZ_DATA = {
           "html": "以上皆不會導致編譯錯誤"
         }
       ],
-      "answer": "",
-      "topic": [],
-      "explanationHtml": ""
+      "answer": "C",
+      "topic": [
+        "For Loops"
+      ],
+      "explanationHtml": "<p>迴圈從 <code>i = 0</code> 開始，條件為 <code>i &lt; 3</code>，<code>i</code> 每次增加 1。執行次數為 0, 1, 2 共 3 次。每次印出一個星號，故總共印出三個星號 <code>***</code>。</p>"
     },
     {
       "type": "multiple-choice",
@@ -182,9 +192,11 @@ window.QUIZ_DATA = {
           "html": "不會回傳任何值，遞迴會導致堆疊溢位 (Stack Overflow) 錯誤。"
         }
       ],
-      "answer": "",
-      "topic": [],
-      "explanationHtml": ""
+      "answer": "D",
+      "topic": [
+        "Classes & Objects"
+      ],
+      "explanationHtml": "<p>定義一個類別時，使用 <code>class</code> 關鍵字，後接類別名稱。正確語法為 <code>public class Dog { ... }</code>。</p>"
     },
     {
       "type": "multiple-choice",
@@ -213,9 +225,11 @@ window.QUIZ_DATA = {
           "html": "<code>if (values[index] &lt; values[index + 1])</code>"
         }
       ],
-      "answer": "",
-      "topic": [],
-      "explanationHtml": ""
+      "answer": "A",
+      "topic": [
+        "Methods"
+      ],
+      "explanationHtml": "<p>當方法不回傳任何值時，回傳型別應標註為 <code>void</code>。</p>"
     },
     {
       "type": "multiple-choice",
@@ -244,9 +258,11 @@ window.QUIZ_DATA = {
           "html": "72"
         }
       ],
-      "answer": "",
-      "topic": [],
-      "explanationHtml": ""
+      "answer": "C",
+      "topic": [
+        "Arrays"
+      ],
+      "explanationHtml": "<p>陣列的索引 (Index) 從 0 開始。<code>temps[2]</code> 指向第三個元素，即 75。</p>"
     },
     {
       "type": "multiple-choice",
@@ -275,9 +291,11 @@ window.QUIZ_DATA = {
           "html": "<code>IndexOutOfBoundsException</code>"
         }
       ],
-      "answer": "",
-      "topic": [],
-      "explanationHtml": ""
+      "answer": "B",
+      "topic": [
+        "Inheritance"
+      ],
+      "explanationHtml": "<p>在 Java 中，子類別使用 <code>extends</code> 關鍵字來繼承父類別。例如 <code>public class Cat extends Animal</code>。</p>"
     },
     {
       "type": "multiple-choice",
@@ -306,9 +324,11 @@ window.QUIZ_DATA = {
           "html": "什麼都不會印出。第一個迴圈是無限迴圈。"
         }
       ],
-      "answer": "",
-      "topic": [],
-      "explanationHtml": ""
+      "answer": "E",
+      "topic": [
+        "Logic Errors"
+      ],
+      "explanationHtml": "<p>程式段落試圖存取 <code>data[data.length]</code>。由於索引是從 0 到 <code>length-1</code>，存取 <code>length</code> 會導致 <code>ArrayIndexOutOfBoundsException</code>。</p>"
     },
     {
       "type": "multiple-choice",
@@ -337,9 +357,11 @@ window.QUIZ_DATA = {
           "html": "<code>Toyota Spectre</code>"
         }
       ],
-      "answer": "",
-      "topic": [],
-      "explanationHtml": ""
+      "answer": "E",
+      "topic": [
+        "String Objects"
+      ],
+      "explanationHtml": "<p><code>entry[2]</code> 指向陣列第三個元素 \"Spectre\"。<code>carNames[0]</code> 指向 <code>brands</code> 第一個元素 \"Toyota\"。組合後為 \"Toyota Spectre\"。</p>"
     },
     {
       "type": "multiple-choice",
@@ -368,9 +390,11 @@ window.QUIZ_DATA = {
           "html": "<code>10, 16, 19</code>"
         }
       ],
-      "answer": "",
-      "topic": [],
-      "explanationHtml": ""
+      "answer": "A",
+      "topic": [
+        "String Methods"
+      ],
+      "explanationHtml": "<p><code>indexOf(\"e\")</code> 回傳字元 \"e\" 第一次出現的索引位置。在 \"AP Computer Science A\" 中，索引 0 是 'A'，索引 9 才是第一個 'e' (Computer 的第六個字元)。</p>"
     },
     {
       "type": "multiple-choice",
@@ -399,9 +423,11 @@ window.QUIZ_DATA = {
           "html": "<code>if (value == 1 &amp;&amp; value == 2) count += value;</code>"
         }
       ],
-      "answer": "",
-      "topic": [],
-      "explanationHtml": ""
+      "answer": "C",
+      "topic": [
+        "If-Else Logic"
+      ],
+      "explanationHtml": "<p>原程式中，如果 <code>value</code> 是 1，<code>count</code> 加 1；如果 <code>value</code> 是 2，<code>count</code> 加 2。這等同於在 <code>value</code> 為 1 或 2 時，直接將 <code>value</code> 的值加到 <code>count</code> 上。</p>"
     },
     {
       "type": "multiple-choice",
@@ -430,9 +456,11 @@ window.QUIZ_DATA = {
           "html": "I, II 和 III"
         }
       ],
-      "answer": "",
-      "topic": [],
-      "explanationHtml": ""
+      "answer": "E",
+      "topic": [
+        "Boolean Expressions"
+      ],
+      "explanationHtml": "<p>- I 是直接將邏輯條件寫成一個布林運算式。     - II 是使用反向邏輯 (De Morgan's Laws)。     - III 使用多個 <code>if</code> 回傳 <code>true</code>，最後回傳 <code>false</code>，邏輯效果完全一致。</p>"
     },
     {
       "type": "multiple-choice",
@@ -461,9 +489,11 @@ window.QUIZ_DATA = {
           "html": "<code>\"APAPAPAP\"</code>"
         }
       ],
-      "answer": "",
-      "topic": [],
-      "explanationHtml": ""
+      "answer": "C",
+      "topic": [
+        "String Assignment"
+      ],
+      "explanationHtml": "<p>1. <code>entry2 = entry1;</code> -&gt; <code>entry2</code> 變為 \"ap\"     2. <code>entry1 = entry1 + entry2;</code> -&gt; <code>entry1</code> 變為 \"ap\" + \"ap\" = \"apap\"     3. <code>entry3 = entry1 + entry2;</code> -&gt; <code>entry3</code> 變為 \"apap\" + \"ap\" = \"apapap\"     回傳 \"apapap\"。</p>"
     },
     {
       "type": "multiple-choice",
@@ -492,9 +522,11 @@ window.QUIZ_DATA = {
           "html": "<code>for (int index = 0; index &lt; planets.length / 2; index++) { String temp = planets[index]; planets[index] = planets[planets.length - 1 - index]; planets[planets.length - 1 - index] = temp; }</code>"
         }
       ],
-      "answer": "",
-      "topic": [],
-      "explanationHtml": ""
+      "answer": "E",
+      "topic": [
+        "Array Algorithms (Reverse)"
+      ],
+      "explanationHtml": "<p>反轉陣列需要將 <code>i</code> 與 <code>length - 1 - i</code> 交換。關鍵是只需要遍歷到陣列的一半 (<code>length / 2</code>)。如果遍歷全程，會交換兩次導致陣列恢復原狀。</p>"
     },
     {
       "type": "multiple-choice",
@@ -523,9 +555,11 @@ window.QUIZ_DATA = {
           "html": "<code>stop</code>"
         }
       ],
-      "answer": "",
-      "topic": [],
-      "explanationHtml": ""
+      "answer": "C",
+      "topic": [
+        "Loop Iteration Counting"
+      ],
+      "explanationHtml": "<p>迴圈從 <code>start</code> 開始到 <code>stop</code> (包含等於)，次數計算公式為 <code>(包含的結束值 - 起始值) + 1</code>，即 <code>stop - start + 1</code>。</p>"
     },
     {
       "type": "multiple-choice",
@@ -554,9 +588,11 @@ window.QUIZ_DATA = {
           "html": "30 到 50 之間的任何實數 (包含 30 與 50)"
         }
       ],
-      "answer": "",
-      "topic": [],
-      "explanationHtml": ""
+      "answer": "B",
+      "topic": [
+        "Math.random()"
+      ],
+      "explanationHtml": "<p>1. <code>Math.random() * 30</code> 產生 [0, 30) 的隨機數。     2. <code>+ 20</code> 產生 [20, 50) 的隨機數。     3. <code>(int)</code> 強制轉型後為 20 到 49 的整數。     4. <code>num += 5</code> 後範圍變為 25 到 54。     5. <code>num / 5</code> 是整數除法，25/5=5, 54/5=10。結果範圍是 5 到 10 之間的整數。</p>"
     },
     {
       "type": "multiple-choice",
@@ -585,9 +621,11 @@ window.QUIZ_DATA = {
           "html": "<code>[c, m, u, e]</code>"
         }
       ],
-      "answer": "",
-      "topic": [],
-      "explanationHtml": ""
+      "answer": "B",
+      "topic": [
+        "ArrayList & Modulo"
+      ],
+      "explanationHtml": "<p>- <code>k=0</code>: <code>words.add(substring(0))</code> -&gt; \"[computer]\", <code>k++</code> (k=1), 迴圈結束 <code>k++</code> (k=2)     - <code>k=2</code>: <code>words.add(substring(2))</code> -&gt; \"[computer, mputer]\", <code>k++</code> (k=3), 迴圈結束 <code>k++</code> (k=4)     - 以此類推，每次挑選偶數索引位置開始的子字串。</p>"
     },
     {
       "type": "multiple-choice",
@@ -616,9 +654,11 @@ window.QUIZ_DATA = {
           "html": "<code>return (x + y) % 2 &gt; (y + y) % 2;</code>"
         }
       ],
-      "answer": "",
-      "topic": [],
-      "explanationHtml": ""
+      "answer": "D",
+      "topic": [
+        "Logic Design"
+      ],
+      "explanationHtml": "<p>觀察測資：當 x 等於 y 時回傳 true，不等時回傳 false。這是典型的相等判別 <code>x == y</code>。</p>"
     },
     {
       "type": "multiple-choice",
@@ -647,9 +687,11 @@ window.QUIZ_DATA = {
           "html": "此方法不需要 <code>else</code> 區塊。"
         }
       ],
-      "answer": "",
-      "topic": [],
-      "explanationHtml": ""
+      "answer": "A",
+      "topic": [
+        "ArrayList Manipulation"
+      ],
+      "explanationHtml": "<p>此方法正確處理了 <code>remove</code> 時的索引偏移。只有在「沒有移除」時才遞增 <code>numWord</code>，確保被移除位置的新元素（原後方元素移過來的）能夠被下一次檢查。這能避免漏掉連續滿足條件的元素。</p>"
     },
     {
       "type": "multiple-choice",
@@ -678,9 +720,11 @@ window.QUIZ_DATA = {
           "html": "<code>SCSPCSAPCS</code>"
         }
       ],
-      "answer": "",
-      "topic": [],
-      "explanationHtml": ""
+      "answer": "C",
+      "topic": [
+        "Recursion"
+      ],
+      "explanationHtml": "<p>- <code>wO(\"APCS\")</code> -&gt; wacky=\"PCS\", 呼叫 <code>wO(\"PCS\")</code>, 印 \"PCS\"     - <code>wO(\"PCS\")</code> -&gt; wacky=\"CS\", 呼叫 <code>wO(\"CS\")</code>, 印 \"CS\"     - <code>wO(\"CS\")</code> -&gt; wacky=\"S\", 呼叫 <code>wO(\"S\")</code>, 印 \"S\"     - <code>wO(\"S\")</code> -&gt; wacky=\"\", 呼叫 <code>wO(\"\")</code>, 印 \"\"     - 遞迴返回順序印出：<code>\"\"</code> + <code>\"S\"</code> + <code>\"CS\"</code> + <code>\"PCS\"</code>，最終合併輸出為 <code>SCSPCS</code>。</p>"
     },
     {
       "type": "multiple-choice",
@@ -709,9 +753,11 @@ window.QUIZ_DATA = {
           "html": "I, II 和 III"
         }
       ],
-      "answer": "",
-      "topic": [],
-      "explanationHtml": ""
+      "answer": "D",
+      "topic": [
+        "Boolean Equivalence"
+      ],
+      "explanationHtml": "<p>- 原方法：兩個都非負才有效。     - I: <code>!(num1 &lt; 0 || num2 &lt; 0)</code> 根據德摩根定律等同於 <code>(num1 &gt;= 0 &amp;&amp; num2 &gt;= 0)</code>。     - II: 分開檢查負數，任一為負就無效，否則有效。正確。     - III: 錯誤。例如 <code>num1=5, num2=-10</code>，總和為負，但並不能涵蓋所有單一變數為負的情況（例如 10, -5 正確答案應為無效，但此處判斷有效）。</p>"
     },
     {
       "type": "multiple-choice",
@@ -740,9 +786,11 @@ window.QUIZ_DATA = {
           "html": "編譯錯誤"
         }
       ],
-      "answer": "",
-      "topic": [],
-      "explanationHtml": ""
+      "answer": "C",
+      "topic": [
+        "Instance Variables"
+      ],
+      "explanationHtml": "<p><code>10.0 (初始)</code> + <code>5.0 (add)</code> - <code>2.0 (reduce)</code> = <code>13.0</code>。</p>"
     },
     {
       "type": "multiple-choice",
@@ -771,9 +819,11 @@ window.QUIZ_DATA = {
           "html": "兩者都支援自動裝箱 (Autoboxing)。"
         }
       ],
-      "answer": "",
-      "topic": [],
-      "explanationHtml": ""
+      "answer": "A",
+      "topic": [
+        "ArrayList vs Array"
+      ],
+      "explanationHtml": "<p>陣列可以存基本型別（int, double），但 <code>ArrayList</code> 只能儲存物件型別。</p>"
     },
     {
       "type": "multiple-choice",
@@ -802,9 +852,11 @@ window.QUIZ_DATA = {
           "html": "<code>{2, 2, 3, 4, 5}</code>"
         }
       ],
-      "answer": "",
-      "topic": [],
-      "explanationHtml": ""
+      "answer": "B",
+      "topic": [
+        "Array Shifts"
+      ],
+      "explanationHtml": "<p>迴圈將每個元素後方的值往前移。<code>nums[0]=nums[1]</code>(2), <code>nums[1]=nums[2]</code>(3)... 直到最後一個元素 <code>nums[4]</code> 沒有被迴圈改動到，保持原值 5。故結果為 <code>{2, 3, 4, 5, 5}</code>。</p>"
     },
     {
       "type": "multiple-choice",
@@ -833,9 +885,11 @@ window.QUIZ_DATA = {
           "html": "所有的類別預設都繼承自 <code>String</code> 類別。"
         }
       ],
-      "answer": "",
-      "topic": [],
-      "explanationHtml": ""
+      "answer": "C",
+      "topic": [
+        "Inheritance"
+      ],
+      "explanationHtml": "<p>子類別不能直接存取父類別的 <code>private</code> 變數。Java 僅支援單一繼承。<code>super</code> 是呼叫父類別建構子的唯一方式。</p>"
     },
     {
       "type": "multiple-choice",
@@ -864,9 +918,11 @@ window.QUIZ_DATA = {
           "html": "<code>O WORLD</code>"
         }
       ],
-      "answer": "",
-      "topic": [],
-      "explanationHtml": ""
+      "answer": "B",
+      "topic": [
+        "Method Chaining"
+      ],
+      "explanationHtml": "<p><code>s.substring(6)</code> 從索引 6 開始（包含 'W'）截取到最後，得到 \"World\"。接著 <code>toUpperCase()</code> 轉換為大寫。</p>"
     },
     {
       "type": "multiple-choice",
@@ -895,9 +951,11 @@ window.QUIZ_DATA = {
           "html": "編譯錯誤"
         }
       ],
-      "answer": "",
-      "topic": [],
-      "explanationHtml": ""
+      "answer": "C",
+      "topic": [
+        "Static Variables"
+      ],
+      "explanationHtml": "<p><code>static</code> 變數 <code>count</code> 由所有 <code>Counter</code> 物件共享。建立兩個物件會執行兩次 <code>count++</code>，結果為 2。</p>"
     },
     {
       "type": "multiple-choice",
@@ -926,9 +984,11 @@ window.QUIZ_DATA = {
           "html": "執行時拋出例外。"
         }
       ],
-      "answer": "",
-      "topic": [],
-      "explanationHtml": ""
+      "answer": "D",
+      "topic": [
+        "Static Methods"
+      ],
+      "explanationHtml": "<p>靜態方法 (Static Method) 不能直接存取非靜態（實例）變數。如果變數 <code>count</code> 不是 static，<code>getCount()</code> 卻是 static，程式會發生編譯錯誤。</p>"
     },
     {
       "type": "multiple-choice",
@@ -957,9 +1017,11 @@ window.QUIZ_DATA = {
           "html": "<code>ArrayIndexOutOfBoundsException</code>"
         }
       ],
-      "answer": "",
-      "topic": [],
-      "explanationHtml": ""
+      "answer": "C",
+      "topic": [
+        "2D Arrays"
+      ],
+      "explanationHtml": "<p>二維陣列是由陣列組成的陣列。<code>data[1]</code> 指向 <code>{3, 4, 5}</code> 這個長度為 3 的陣列。</p>"
     },
     {
       "type": "multiple-choice",
@@ -988,9 +1050,11 @@ window.QUIZ_DATA = {
           "html": "<code>void</code>"
         }
       ],
-      "answer": "",
-      "topic": [],
-      "explanationHtml": ""
+      "answer": "B",
+      "topic": [
+        "final Keyword"
+      ],
+      "explanationHtml": "<p><code>final class</code> 禁止被繼承，<code>final method</code> 禁止被覆寫 (override)。</p>"
     },
     {
       "type": "multiple-choice",
@@ -1019,9 +1083,11 @@ window.QUIZ_DATA = {
           "html": "0.3"
         }
       ],
-      "answer": "",
-      "topic": [],
-      "explanationHtml": ""
+      "answer": "A",
+      "topic": [
+        "Integer Division & Casting"
+      ],
+      "explanationHtml": "<p><code>a / b</code> (10 / 3) 發生在整數運算中，結果為 3。其後將 3 賦值給 <code>double</code> 變數 <code>c</code>，自動轉型為 3.0。</p>"
     },
     {
       "type": "multiple-choice",
@@ -1050,9 +1116,11 @@ window.QUIZ_DATA = {
           "html": "介面可以用來定義一組共同的行為。"
         }
       ],
-      "answer": "",
-      "topic": [],
-      "explanationHtml": ""
+      "answer": "C",
+      "topic": [
+        "Interfaces"
+      ],
+      "explanationHtml": "<p>介面不能包含實例變數 (instance variables)，只能包含 <code>static final</code> 的常數。</p>"
     },
     {
       "type": "multiple-choice",
@@ -1081,9 +1149,11 @@ window.QUIZ_DATA = {
           "html": "<code>String student = names[(int) (Math.random() * (names.length + 1))];</code>"
         }
       ],
-      "answer": "",
-      "topic": [],
-      "explanationHtml": ""
+      "answer": "A",
+      "topic": [
+        "Math.random() Indexing"
+      ],
+      "explanationHtml": "<p>正確公式為 <code>(int)(Math.random() * length)</code>。這會產生 0 到 <code>length-1</code> 之間的隨機整數索引。</p>"
     },
     {
       "type": "multiple-choice",
@@ -1112,9 +1182,11 @@ window.QUIZ_DATA = {
           "html": "I, II 和 III"
         }
       ],
-      "answer": "",
-      "topic": [],
-      "explanationHtml": ""
+      "answer": "D",
+      "topic": [
+        "Complex Boolean Logic"
+      ],
+      "explanationHtml": "<p>- I: <code>(7 &lt; 15) || (15 &lt; -6)</code> -&gt; <code>true || false</code> -&gt; <code>true</code>     - II: <code>!(7 &lt; 15) &amp;&amp; (7 &lt; -6)</code> -&gt; <code>false &amp;&amp; false</code> -&gt; <code>false</code>     - III: <code>(7 == 15) || !(15 == -6)</code> -&gt; <code>false || !false</code> -&gt; <code>true</code>     故 I 與 III 為真。</p>"
     },
     {
       "type": "multiple-choice",
@@ -1143,9 +1215,11 @@ window.QUIZ_DATA = {
           "html": "參考遺失"
         }
       ],
-      "answer": "",
-      "topic": [],
-      "explanationHtml": ""
+      "answer": "D",
+      "topic": [
+        "Object References"
+      ],
+      "explanationHtml": "<p>1. <code>c1=(0,10)</code>, <code>c2=(20,30)</code>, <code>c3</code> 指向 <code>c1</code> 的記憶體位置。     2. <code>c3.setX(c2.getY())</code>: 透過 <code>c3</code> 修改了 <code>c1.x</code> = 30。此時 <code>c1=(30,10)</code>。     3. <code>c3 = c2</code>: <code>c3</code> 現在改指向 <code>c2</code>。     4. <code>c3.setY(c2.getX())</code>: 修改 <code>c2.y</code> = <code>c2.x</code>(20)。此時 <code>c2=(20,20)</code>。     5. <code>c2.setX(c1.getX())</code>: 修改 <code>c2.x</code> = <code>c1.x</code>(30)。此時 <code>c2=(30,20)</code>。     最終 <code>c1.getX()</code> 回傳 30。</p>"
     },
     {
       "type": "multiple-choice",
@@ -1174,9 +1248,11 @@ window.QUIZ_DATA = {
           "html": "以上皆非"
         }
       ],
-      "answer": "",
-      "topic": [],
-      "explanationHtml": ""
+      "answer": "C",
+      "topic": [
+        "Object References"
+      ],
+      "explanationHtml": "<p>承上題追蹤，步驟 4 結尾 <code>c2.y</code> 被設為 20。步驟 5 僅修改 <code>c2.x</code>。因此 <code>c2.getY()</code> 回傳 20。</p>"
     },
     {
       "type": "multiple-choice",
@@ -1205,9 +1281,11 @@ window.QUIZ_DATA = {
           "html": "必須先轉型為 House 才能呼叫 getSqFeet()"
         }
       ],
-      "answer": "",
-      "topic": [],
-      "explanationHtml": ""
+      "answer": "C",
+      "topic": [
+        "Polymorphism"
+      ],
+      "explanationHtml": "<p>只要是 <code>Building</code> 或其子類別 <code>House</code> 的物件，都繼承了 <code>getSqFeet()</code> 方法。使用增強型 for 迴圈或普通 for 迴圈透過 <code>Building</code> 引用呼叫該方法皆合法。</p>"
     },
     {
       "type": "multiple-choice",
@@ -1236,9 +1314,11 @@ window.QUIZ_DATA = {
           "html": "編譯錯誤，因為 <code>House</code> 的 <code>getSize</code> 覆寫了父類別。"
         }
       ],
-      "answer": "",
-      "topic": [],
-      "explanationHtml": ""
+      "answer": "B",
+      "topic": [
+        "Dynamic Dispatch (Polymorphism)"
+      ],
+      "explanationHtml": "<p>雖然變數型別都是 <code>Building</code>，但 <code>getSize()</code> 是實體方法，會執行記憶體中「真實物件」的方法。     - <code>b1</code> 是 <code>Building</code> 物件，執行 <code>Building.getSize()</code> -&gt; \"3 rooms and 2000 square feet\"     - <code>b2</code> 與 <code>b3</code> 都是指向 <code>House</code> 物件，執行 <code>House.getSize()</code> -&gt; \"2500 square feet and 4 bedrooms.\"</p>"
     }
   ],
   "sectionB": []

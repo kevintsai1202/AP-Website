@@ -117,15 +117,18 @@ def parse_mock4_section_a_answers() -> dict[int, dict]:
     blocks = split_blocks_by_heading(text, r"^###\s+(\d+)\s*$")
     answer_map: dict[int, dict] = {}
     for number, block in blocks:
-        answer_match = re.search(r"- \*\*答案\*\*：`?([A-E])`?", block)
+        answer_match = re.search(r"- \*\*(?:答案|Answer)\*\*\s*[:：]\s*(?:\()?[`]*([A-E])[`]*(?:\))?", block)
         if not answer_match:
-            answer_match = re.search(r"- 答案：`?([A-E])`?", block)
-        topic_match = re.search(r"- \*\*課程主題\*\*：(.+)", block)
+            answer_match = re.search(r"- (?:答案|Answer)\s*[:：]\s*(?:\()?[`]*([A-E])[`]*(?:\))?", block)
+        
+        topic_match = re.search(r"- \*\*(?:課程主題|主題|Topic)\*\*\s*[:：]\s*(.+)", block)
         if not topic_match:
-            topic_match = re.search(r"- 課程主題：(.+)", block)
-        explanation_match = re.search(r"- \*\*詳細說明\*\*：([\s\S]+)$", block)
+            topic_match = re.search(r"- (?:課程主題|主題|Topic)\s*[:：]\s*(.+)", block)
+            
+        explanation_match = re.search(r"- \*\*(?:詳細說明|解析|Explanation)\*\*\s*[:：]\s*([\s\S]+)$", block)
         if not explanation_match:
-            explanation_match = re.search(r"- 詳細說明：([\s\S]+)$", block)
+            explanation_match = re.search(r"- (?:詳細說明|解析|Explanation)\s*[:：]\s*([\s\S]+)$", block)
+            
         answer_map[int(number)] = {
             "answer": answer_match.group(1) if answer_match else "",
             "topic": [topic_match.group(1).strip()] if topic_match else [],
