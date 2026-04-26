@@ -12,6 +12,9 @@ SITE_DATA_PATH = ROOT_DIR / "site" / "data" / "quiz-data.js"
 
 def format_option_html(option_markdown: str) -> str:
     """格式化選項 HTML，必要時把 OCR 用斜線表示的換行改回實際換行。"""
+    if "```" in option_markdown:
+        return markdown_to_html(option_markdown)
+
     lines = [line.strip().removeprefix("- ").strip() for line in option_markdown.strip().splitlines() if line.strip()]
     if len(lines) > 1:
         return "<br>".join(apply_inline_markdown(line) for line in lines)
@@ -106,14 +109,14 @@ def markdown_to_html(markdown: str) -> str:
     for line in lines:
         stripped = line.rstrip()
 
-        if stripped.startswith("```"):
+        if stripped.lstrip().startswith("```"):
             flush_paragraph()
             flush_list()
             flush_table()
             if code_buffer:
                 flush_code()
             else:
-                code_language = stripped.removeprefix("```").strip()
+                code_language = stripped.lstrip().removeprefix("```").strip()
             continue
 
         if code_language or code_buffer:
@@ -182,7 +185,7 @@ def parse_section_a_questions() -> list[dict]:
         in_options = False
 
         for line in lines:
-            option_match = re.match(r"^- \(([A-E])\)\s+(.*)$", line)
+            option_match = re.match(r"^- \(([A-E])\)\s*(.*)$", line)
             if option_match:
                 in_options = True
                 if current_option_key:

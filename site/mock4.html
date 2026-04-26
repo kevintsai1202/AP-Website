@@ -15,18 +15,19 @@
                 <h1>Mock 4 Studio</h1>
                 <p class="hero__lede">
                     這是針對「模擬考試 4」的專屬互動站。
-                    包含 40 題選擇題的即時判題與詳細解析。
+                    包含 40 題選擇題的即時判題，以及 4 題自由作答的解題工坊與參考答案。
                 </p>
                 <div class="hero__actions">
                     <button id="start-section-a" class="button button--primary" type="button">開始 Section I 測驗</button>
+                    <button id="start-section-b" class="button button--ghost" type="button">進入 Section II 解題工坊</button>
                     <a href="./index.html" class="button button--ghost">返回主站題庫</a>
                 </div>
             </div>
             <aside class="hero__stats">
                 <article class="stat-card">
                     <span class="stat-card__label">題量</span>
-                    <strong id="stat-total">40 題</strong>
-                    <small>Section I 選擇題</small>
+                    <strong id="stat-total">44 題</strong>
+                    <small>40 題選擇題 + 4 題自由作答</small>
                 </article>
                 <article class="stat-card">
                     <span class="stat-card__label">學習節奏</span>
@@ -50,6 +51,7 @@
                     </div>
                     <nav class="mode-switch" aria-label="測驗模式">
                         <button class="mode-chip is-active" data-mode="sectionA" type="button">Section I</button>
+                        <button class="mode-chip" data-mode="sectionB" type="button">Section II</button>
                     </nav>
                     <div class="progress-box">
                         <div class="progress-box__meta">
@@ -97,6 +99,11 @@
                             <h3>Section I 選擇題練習</h3>
                             <p>完成全 40 題挑戰，立即查看課程主題與詳細解說。</p>
                         </button>
+                        <button class="mode-card" data-launch="sectionB" type="button">
+                            <span class="mode-card__tag">詳解工坊</span>
+                            <h3>Section II 自由作答練習</h3>
+                            <p>先寫下解題草稿，再對照核心步驟、Java 參考程式與程式說明。</p>
+                        </button>
                     </div>
                 </article>
 
@@ -111,6 +118,10 @@
                     <div id="question-body" class="question-body"></div>
                     <form id="question-form" class="question-form">
                         <div id="options-box" class="options-box"></div>
+                        <div id="free-response-box" class="free-response-box is-hidden">
+                            <label class="field-label" for="free-response-input">先寫下你的解題思路或程式草稿</label>
+                            <textarea id="free-response-input" rows="10" placeholder="在這裡輸入你的作答內容"></textarea>
+                        </div>
                         <div class="form-actions">
                             <button id="submit-answer" class="button button--primary" type="submit">提交答案</button>
                             <button id="next-question" class="button button--ghost is-hidden" type="button">下一題</button>

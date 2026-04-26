@@ -1,7 +1,7 @@
 # 考題 PDF 轉 Markdown、中文翻譯、詳解、答案校準與測驗網站規格
 
 ## 1. 架構與選型
-- 目標：將 `模2_SectionA.pdf` 與 `模2_SectionB.pdf` 轉為可閱讀的 Markdown，提供繁體中文翻譯版本，補充含課程主題標註的詳細參考解答，校準答案使其以正確程式結果與 Java 語義為準，並建立互動式測驗學習網站。
+- 目標：將 `模2_SectionA.pdf`、`模2_SectionB.pdf`、`模考4_SecionA.pdf`、`模考4_SectionB.pdf`、`2024-sectionA.pdf` 與 `ap24-secionB.pdf` 轉為可閱讀的 Markdown，提供繁體中文翻譯版本，補充含課程主題標註的詳細參考解答，校準答案使其以正確程式結果與 Java 語義為準，並建立互動式測驗學習網站。
 - 選型：
   - PDF 渲染：`PyMuPDF (fitz)`，用於將掃描型 PDF 每頁轉為影像。
   - OCR：`Tesseract OCR`，語系以 `eng` 為主，將英文考題轉成文字。
@@ -13,6 +13,8 @@
   - 題目對應課程主題說明
   - 經人工校準的答案與選項修正
   - 測驗網站靜態頁面與題庫資料檔
+  - `mock4.html` 專區需同時支援 Mock 4 Section I 選擇題與 Mock 4 Section II 自由作答題，兩者以不同 section / mode 呈現。
+  - `ap2024.html` 專區需同時支援 2024 Section I 選擇題與 2024 Section II 自由作答題，並沿用現有互動題庫架構。
 
 ## 2. 資料模型
 ```mermaid
@@ -36,6 +38,8 @@ classDiagram
       +string answer
       +string explanation
       +string topic
+      +string code
+      +string programNote
     }
 
     class QuizState {
@@ -60,6 +64,8 @@ classDiagram
 8. 將題目與解答轉為網站題庫資料，提供作答、判題、進度與詳解檢視流程。
 9. 逐題檢查答案是否符合正確程式執行結果；若 OCR 使選項失真，優先修正選項與答案文字，而不是沿用原本勾選結果。
 10. 當使用者指出特定題目的 OCR 選項內容時，需回寫題本、詳解與網站題庫，保持三者一致。
+11. Mock 4 Section II 需與既有 `mock4.html` 架構合併：左側導航加入 Section II，首頁模式卡加入自由作答入口，題庫資料放在 `window.QUIZ_DATA.sectionB`，每題需提供繁體中文題目、課程主題、解題核心、步驟、Java 參考程式與程式說明。
+12. 2024 專區需建立獨立 `ap2024.html` 與 `site/data/ap2024-data.js`，不覆蓋主站與 Mock 4 題庫；Section I 沿用單選自動判題，Section II 沿用自由作答自評模式。
 
 ## 4. 虛擬碼
 ```text
@@ -79,6 +85,14 @@ for each pdf in exam_pdfs
   verify answers against actual Java semantics
   repair OCR-damaged options when needed
   transform markdown into quiz data
+  if pdf belongs to Mock 4 Section B
+    parse free-response questions and answers
+    append questions under window.QUIZ_DATA.sectionB
+    enable Section II entry points in mock4.html
+  if pdf belongs to AP 2024
+    build ap2024 markdown and answer files
+    export window.QUIZ_DATA to ap2024-data.js
+    create ap2024.html that reuses app.js
   render interactive learning website
 ```
 
@@ -91,9 +105,13 @@ flowchart LR
     OCR --> Markdown[Markdown 文件]
     Task --> Answers[詳細參考解答]
     Task --> Site[互動測驗網站]
+    Site --> Mock4[Mock 4 專區]
+    Site --> AP2024[AP 2024 專區]
     Markdown --> User
     Answers --> User
     Site --> User
+    Mock4 --> User
+    AP2024 --> User
 ```
 
 ## 6. 容器/部署概觀
@@ -117,6 +135,8 @@ flowchart LR
     Translation[中文整理與翻譯]
     Answering[題目解答整理]
     QuizData[題庫資料轉換]
+    Mock4Data[Mock 4 題庫資料]
+    AP2024Data[AP 2024 題庫資料]
     WebUI[互動網站介面]
     Output[Markdown 與網站輸出]
 
@@ -126,7 +146,11 @@ flowchart LR
     Translation --> Output
     Answering --> Output
     Answering --> QuizData
+    Answering --> Mock4Data
+    Answering --> AP2024Data
     QuizData --> WebUI
+    Mock4Data --> WebUI
+    AP2024Data --> WebUI
     WebUI --> Output
 ```
 
@@ -138,6 +162,7 @@ sequenceDiagram
     participant P as PDF
     participant O as OCR
     participant M as Markdown
+    participant S as Site
 
     U->>A: 將考題轉為 md 文件並翻成中文
     A->>P: 讀取 PDF
@@ -146,6 +171,8 @@ sequenceDiagram
     A->>M: 重整並翻譯內容
     A->>M: 撰寫詳細參考解答與課程主題
     A->>M: 生成題庫資料與網站介面
+    A->>S: 更新 Mock 4 Section II 入口與題庫
+    A->>S: 建立 AP 2024 專區入口與題庫
     M-->>U: 交付 Markdown、答案與網站
 ```
 
@@ -174,6 +201,8 @@ erDiagram
       string answer
       string explanation
       string topic
+      string code
+      string program_note
     }
 
     QUIZ_STATE {
@@ -201,6 +230,10 @@ classDiagram
     class QuizDataBuilder {
       +buildSectionA()
       +buildSectionB()
+      +buildMock4SectionA()
+      +buildMock4SectionB()
+      +buildAP2024SectionA()
+      +buildAP2024SectionB()
       +export()
     }
 
@@ -227,7 +260,12 @@ flowchart TD
     Parse --> Translate[翻譯為繁體中文]
     Translate --> Answer[整理詳細參考解答]
     Answer --> Quiz[整理題庫資料]
-    Quiz --> Write[輸出 Markdown 與網站]
+    Quiz --> Dedicated{是否為專區頁}
+    Dedicated -- Mock 4 --> MergeMock4[合併至 mock4.html 專區資料]
+    Dedicated -- AP 2024 --> MergeAP2024[輸出至 ap2024.html 專區資料]
+    Dedicated -- 否 --> Write[輸出 Markdown 與網站]
+    MergeMock4 --> Write
+    MergeAP2024 --> Write
     Write --> End([完成])
 ```
 

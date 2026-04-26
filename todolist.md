@@ -23,3 +23,14 @@
 - [completed] 修正使用者指出的單題 OCR 選項內容
 - [completed] 回寫第 5 題選項 D 為 5
 - [completed] 重建網站題庫資料並驗證第 5 題顯示
+- [completed] 分析 `mock4.html` 既有架構與 `模考4_SectionB.pdf` 題本
+- [completed] 將 `模考4_SectionB.pdf` OCR 後整理為繁體中文題本
+- [completed] 撰寫 Mock 4 Section II 參考答案與 Java 範例程式
+- [completed] 擴充 `build_mock4_data.py`，將 Section II 題庫合併到 `mock4-data.js`
+- [completed] 更新 `mock4.html`，新增 Section II 獨立入口與自由作答輸入區
+- [completed] 驗證 Mock 4 Section I / Section II 互動流程
+- [completed] 更新文件：補充 2024 Section I / Section II 專區需求
+- [completed] 整理 `2024-sectionA.pdf` 與 `ap24-secionB.pdf` 的 2024 專用題本與答案檔
+- [completed] 建立 `build_ap2024_data.py` 與 `site/data/ap2024-data.js`
+- [completed] 建立 `site/ap2024.html`，沿用現有雙 section 架構
+- [completed] 驗證 AP 2024 Section I / Section II 互動流程

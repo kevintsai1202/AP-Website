@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AP 2024 - AP CSA Quiz Studio</title>
+    <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+    <div class="page-shell">
+        <header class="hero">
+            <div class="hero__mesh" aria-hidden="true"></div>
+            <div class="hero__copy">
+                <p class="eyebrow">AP Computer Science A / 2024</p>
+                <h1>AP 2024 Studio</h1>
+                <p class="hero__lede">
+                    這是針對 2024 AP Computer Science A 題本建立的專屬互動站。
+                    包含 40 題 Section I 選擇題即時判題，以及 4 題 Section II 自由作答詳解。
+                </p>
+                <div class="hero__actions">
+                    <button id="start-section-a" class="button button--primary" type="button">開始 Section I 測驗</button>
+                    <button id="start-section-b" class="button button--ghost" type="button">進入 Section II 解題工坊</button>
+                    <a href="./index.html" class="button button--ghost">返回主站題庫</a>
+                    <a href="./mock4.html" class="button button--ghost">模擬考試 4 專區</a>
+                </div>
+            </div>
+            <aside class="hero__stats">
+                <article class="stat-card">
+                    <span class="stat-card__label">題量</span>
+                    <strong id="stat-total">44 題</strong>
+                    <small>40 題選擇題 + 4 題自由作答</small>
+                </article>
+                <article class="stat-card">
+                    <span class="stat-card__label">學習節奏</span>
+                    <strong>真題演練</strong>
+                    <small>依 2024 題本整理與翻譯</small>
+                </article>
+                <article class="stat-card">
+                    <span class="stat-card__label">複盤重點</span>
+                    <strong>完整解答</strong>
+                    <small>每題附課程主題與繁體中文解析</small>
+                </article>
+            </aside>
+        </header>
+
+        <main class="workspace">
+            <aside class="sidebar">
+                <section class="panel panel--compact">
+                    <div class="panel__header">
+                        <p class="eyebrow">Learning Flow</p>
+                        <h2>學習導航</h2>
+                    </div>
+                    <nav class="mode-switch" aria-label="測驗模式">
+                        <button class="mode-chip is-active" data-mode="sectionA" type="button">Section I</button>
+                        <button class="mode-chip" data-mode="sectionB" type="button">Section II</button>
+                    </nav>
+                    <div class="progress-box">
+                        <div class="progress-box__meta">
+                            <span id="progress-label">Section I 進度</span>
+                            <strong id="progress-value">0 / 40</strong>
+                        </div>
+                        <div class="progress-bar" aria-hidden="true">
+                            <div id="progress-fill" class="progress-bar__fill"></div>
+                        </div>
+                    </div>
+                    <dl class="summary-list">
+                        <div>
+                            <dt>目前得分</dt>
+                            <dd id="score-value">0</dd>
+                        </div>
+                        <div>
+                            <dt>答對率</dt>
+                            <dd id="accuracy-value">0%</dd>
+                        </div>
+                        <div>
+                            <dt>課程單元</dt>
+                            <dd id="topic-peek">尚未開始</dd>
+                        </div>
+                    </dl>
+                </section>
+
+                <section class="panel panel--compact panel--glow">
+                    <div class="panel__header">
+                        <p class="eyebrow">Review</p>
+                        <h2>作答紀錄</h2>
+                    </div>
+                    <div id="question-pills" class="question-pills" aria-live="polite"></div>
+                </section>
+            </aside>
+
+            <section class="content">
+                <article id="intro-card" class="panel intro-card">
+                    <div class="panel__header">
+                        <p class="eyebrow">Start Here</p>
+                        <h2>AP 2024 練習模式</h2>
+                    </div>
+                    <div class="intro-grid">
+                        <button class="mode-card" data-launch="sectionA" type="button">
+                            <span class="mode-card__tag">自動判題</span>
+                            <h3>Section I 選擇題練習</h3>
+                            <p>依題本順序完成 40 題，提交後立即查看正解、課程主題與解析。</p>
+                        </button>
+                        <button class="mode-card" data-launch="sectionB" type="button">
+                            <span class="mode-card__tag">詳解工坊</span>
+                            <h3>Section II 自由作答練習</h3>
+                            <p>先寫下解題草稿，再對照核心步驟、Java 參考程式與程式說明。</p>
+                        </button>
+                    </div>
+                </article>
+
+                <article id="question-card" class="panel question-card is-hidden">
+                    <div class="question-card__header">
+                        <div>
+                            <p id="question-kicker" class="eyebrow">Section I</p>
+                            <h2 id="question-title">第 1 題</h2>
+                        </div>
+                        <span id="question-type" class="pill">單選題</span>
+                    </div>
+                    <div id="question-body" class="question-body"></div>
+                    <form id="question-form" class="question-form">
+                        <div id="options-box" class="options-box"></div>
+                        <div id="free-response-box" class="free-response-box is-hidden">
+                            <label class="field-label" for="free-response-input">先寫下你的解題思路或程式草稿</label>
+                            <textarea id="free-response-input" rows="10" placeholder="在這裡輸入你的作答內容"></textarea>
+                        </div>
+                        <div class="form-actions">
+                            <button id="submit-answer" class="button button--primary" type="submit">提交答案</button>
+                            <button id="next-question" class="button button--ghost is-hidden" type="button">下一題</button>
+                        </div>
+                    </form>
+                </article>
+
+                <article id="feedback-card" class="panel feedback-card is-hidden" aria-live="polite">
+                    <div class="feedback-card__header">
+                        <div>
+                            <p class="eyebrow">Result</p>
+                            <h2 id="feedback-title">作答結果</h2>
+                        </div>
+                        <span id="feedback-badge" class="feedback-badge">正確</span>
+                    </div>
+                    <div class="feedback-grid">
+                        <section class="feedback-block">
+                            <h3>結果摘要</h3>
+                            <p id="feedback-summary"></p>
+                        </section>
+                        <section class="feedback-block">
+                            <h3>課程主題</h3>
+                            <div id="feedback-topic" class="tag-list"></div>
+                        </section>
+                    </div>
+                    <details id="explanation-panel" class="explanation-panel">
+                        <summary>展開詳細解說</summary>
+                        <div id="explanation-content" class="explanation-content"></div>
+                    </details>
+                </article>
+
+                <article id="results-card" class="panel results-card is-hidden">
+                    <div class="panel__header">
+                        <p class="eyebrow">Session Summary</p>
+                        <h2 id="results-title">AP 2024 完成</h2>
+                    </div>
+                    <div class="results-overview">
+                        <div class="results-score">
+                            <span>答對題數</span>
+                            <strong id="results-score">0 / 0</strong>
+                        </div>
+                        <div class="results-score">
+                            <span>整體表現</span>
+                            <strong id="results-accuracy">0%</strong>
+                        </div>
+                        <div class="results-score">
+                            <span>建議下一步</span>
+                            <strong id="results-next-step">回看錯題詳解</strong>
+                        </div>
+                    </div>
+                    <div id="review-list" class="review-list"></div>
+                    <div class="form-actions">
+                        <button id="restart-mode" class="button button--primary" type="button">重新開始本模式</button>
+                        <a href="./index.html" class="button button--ghost">返回主站題庫</a>
+                    </div>
+                </article>
+            </section>
+        </main>
+    </div>
+
+    <script src="./data/ap2024-data.js"></script>
+    <script src="./app.js"></script>
+</body>
+</html>
